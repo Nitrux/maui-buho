@@ -9,6 +9,7 @@ import org.mauikit.texteditor as TE
 Maui.Page
 {
     id: control
+    background: null
 
     property alias editor: _editor
     property alias document: _editor.document
@@ -328,124 +329,149 @@ Maui.Page
         }
     }
 
-    SplitView
+    Maui.SplitView
     {
         anchors.fill: parent
         orientation: control.height > control.width ? Qt.Vertical : Qt.Horizontal
+        background: null
+        clip: true
 
-        TE.SimpleTextEditor
+        Maui.SplitViewItem
         {
-            id: _editor
+            background: null
+            padding: 0
+            autoClose: false
+            minimumHeight: minimumWidth
             SplitView.fillWidth: control.height <= control.width
             SplitView.fillHeight: control.height > control.width
-            SplitView.minimumWidth: control.height <= control.width ? 200 : 0
-            SplitView.minimumHeight: control.height > control.width ? 200 : 0
+            SplitView.minimumHeight: control.height > control.width ? minimumHeight : 0
 
-            fileUrl: control.note.url
-            showLineNumbers: false
-            document.autoReload: settings.autoReload
-            document.autoSave: settings.autoSave
-            body.font: settings.font
-            document.enableSyntaxHighlighting: true
-            document.formatName: "Markdown"
-            body.placeholderText: i18n("Title\nBody")
-
-            Rectangle
+            TE.SimpleTextEditor
             {
-                anchors.bottom: parent.bottom
-                anchors.left: parent.left
-                anchors.right: parent.right
-                color: control.tagColor
-                height: 12
-            }
+                id: _editor
+                anchors.fill: parent
 
-            Timer
-            {
-                id: _notifyTimer
-                running: false
-                interval: 2500
-            }
+                fileUrl: control.note.url
+                showLineNumbers: false
+                document.autoReload: settings.autoReload
+                document.autoSave: settings.autoSave
+                body.font: settings.font
+                document.enableSyntaxHighlighting: true
+                document.formatName: "Markdown"
+                body.placeholderText: i18n("Title\nBody")
 
-            Maui.Chip
-            {
-                anchors.top: parent.top
-                anchors.right: parent.right
-                anchors.margins: Maui.Style.space.big
-                visible: _notifyTimer.running
-                label.text: i18n("Note saved")
-                iconSource: "document-save"
-                Maui.Theme.backgroundColor: "yellow"
-            }
-
-            Connections
-            {
-                target: control.document
-                function onFileSaved()
+                Rectangle
                 {
-                    console.log("NOTE SAVED")
-                    _notifyTimer.start()
-                }
-            }
-
-            Maui.ContextualMenu
-            {
-                id: _editorContextMenu
-
-                MenuItem
-                {
-                    text: i18n("Copy")
-                    icon.name: "edit-copy"
-                    enabled: _editor.body.selectedText.length > 0
-                    onTriggered: _editor.body.copy()
+                    anchors.bottom: parent.bottom
+                    anchors.left: parent.left
+                    anchors.right: parent.right
+                    color: control.tagColor
+                    height: 12
                 }
 
-                MenuItem
+                Timer
                 {
-                    text: i18n("Cut")
-                    icon.name: "edit-cut"
-                    enabled: !_editor.body.readOnly && _editor.body.selectedText.length > 0
-                    onTriggered: _editor.body.cut()
+                    id: _notifyTimer
+                    running: false
+                    interval: 2500
                 }
 
-                MenuItem
+                Maui.Chip
                 {
-                    text: i18n("Paste")
-                    icon.name: "edit-paste"
-                    enabled: !_editor.body.readOnly
-                    onTriggered: _editor.body.paste()
+                    anchors.top: parent.top
+                    anchors.right: parent.right
+                    anchors.margins: Maui.Style.space.big
+                    visible: _notifyTimer.running
+                    label.text: i18n("Note saved")
+                    iconSource: "document-save"
+                    Maui.Theme.backgroundColor: "yellow"
                 }
-            }
 
-            TapHandler
-            {
-                parent: _editor.body
-                acceptedButtons: Qt.RightButton
-                onTapped: (eventPoint) => _editorContextMenu.popup(eventPoint.position.x, eventPoint.position.y)
+                Connections
+                {
+                    target: control.document
+                    function onFileSaved()
+                    {
+                        console.log("NOTE SAVED")
+                        _notifyTimer.start()
+                    }
+                }
+
+                Maui.ContextualMenu
+                {
+                    id: _editorContextMenu
+
+                    MenuItem
+                    {
+                        text: i18n("Copy")
+                        icon.name: "edit-copy"
+                        enabled: _editor.body.selectedText.length > 0
+                        onTriggered: _editor.body.copy()
+                    }
+
+                    MenuItem
+                    {
+                        text: i18n("Cut")
+                        icon.name: "edit-cut"
+                        enabled: !_editor.body.readOnly && _editor.body.selectedText.length > 0
+                        onTriggered: _editor.body.cut()
+                    }
+
+                    MenuItem
+                    {
+                        text: i18n("Paste")
+                        icon.name: "edit-paste"
+                        enabled: !_editor.body.readOnly
+                        onTriggered: _editor.body.paste()
+                    }
+                }
+
+                TapHandler
+                {
+                    parent: _editor.body
+                    acceptedButtons: Qt.RightButton
+                    onTapped: (eventPoint) => _editorContextMenu.popup(eventPoint.position.x, eventPoint.position.y)
+                }
             }
         }
 
-        ScrollView
+        Maui.SplitViewItem
         {
-            id: _previewPane
+            background: null
+            padding: 0
             visible: _previewAction.checked
+            autoClose: false
+            minimumHeight: minimumWidth
             SplitView.preferredWidth: control.height <= control.width ? parent.width / 2 : 0
             SplitView.preferredHeight: control.height > control.width ? parent.height / 2 : 0
-            SplitView.minimumWidth: (control.height <= control.width && visible) ? 200 : 0
-            SplitView.minimumHeight: (control.height > control.width && visible) ? 200 : 0
-            clip: true
+            SplitView.minimumWidth: (control.height <= control.width && visible) ? minimumWidth : 0
+            SplitView.minimumHeight: (control.height > control.width && visible) ? minimumHeight : 0
 
-            TextEdit
+            ScrollView
             {
-                width: _previewPane.width
-                padding: Maui.Style.defaultPadding
-                text: _editor.text
-                textFormat: TextEdit.MarkdownText
-                readOnly: true
-                wrapMode: TextEdit.WrapAtWordBoundaryOrAnywhere
-                color: Maui.Theme.textColor
-                selectionColor: Maui.Theme.highlightColor
-                selectedTextColor: Maui.Theme.highlightedTextColor
-                font: settings.font
+                id: _previewPane
+                anchors.fill: parent
+                clip: true
+                Maui.Theme.colorSet: Maui.Theme.View
+                Maui.Theme.inherit: false
+                background: Rectangle
+                {
+                    color: Maui.Theme.backgroundColor
+                }
+
+                TextEdit
+                {
+                    width: _previewPane.width
+                    padding: Maui.Style.defaultPadding
+                    text: _editor.text
+                    textFormat: TextEdit.MarkdownText
+                    readOnly: true
+                    wrapMode: TextEdit.WrapAtWordBoundaryOrAnywhere
+                    color: Maui.Theme.textColor
+                    selectionColor: Maui.Theme.highlightColor
+                    selectedTextColor: Maui.Theme.highlightedTextColor
+                    font: settings.font
+                }
             }
         }
     }

@@ -415,7 +415,7 @@ StackView
 
                 MenuItem
                 {
-                    text: i18n("Preferences")
+                    text: i18n("Settings")
                     icon.name: "settings-configure"
                     onTriggered: windowRoot.openSettingsDialog()
                 }
