@@ -45,6 +45,9 @@ Maui.ApplicationWindow
         property bool autoSave: true
         property bool autoReload: true
         property bool preview: true
+        property string editorTheme: ""
+        property string editorBackgroundColor: ""
+        property string editorTextColor: ""
 
         property font font : defaultFont
     }

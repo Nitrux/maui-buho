@@ -351,11 +351,15 @@ Maui.Page
                 id: _editor
                 anchors.fill: parent
 
+                Maui.Theme.backgroundColor: settings.editorBackgroundColor || control.Maui.Theme.backgroundColor
+
                 fileUrl: control.note.url
                 showLineNumbers: false
                 document.autoReload: settings.autoReload
                 document.autoSave: settings.autoSave
                 body.font: settings.font
+                body.color: settings.editorTextColor || Maui.Theme.textColor
+                document.theme: settings.editorTheme
                 document.enableSyntaxHighlighting: true
                 document.formatName: "Markdown"
                 body.placeholderText: i18n("Title\nBody")

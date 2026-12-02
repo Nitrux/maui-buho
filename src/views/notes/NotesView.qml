@@ -378,22 +378,14 @@ StackView
             {
                 bottomPadding: 10
                 topPadding: 10
-            },
-
-            Maui.SearchField
-            {
-                visible: !cardsView.useSplitToolBars
-                placeholderText: i18n("Search ") + control.list.count + " " + i18n("notes")
-                onAccepted: control.model.filter = text
-                onCleared: control.model.filter = ""
-                implicitWidth: 250
             }
         ]
 
         headBar.middleContent: Maui.SearchField
         {
-            visible: cardsView.useSplitToolBars
             Layout.fillWidth: true
+            Layout.maximumWidth: Maui.Style.units.gridUnit * 20
+            Layout.alignment: Qt.AlignCenter
             placeholderText: i18n("Search ") + control.list.count + " " + i18n("notes")
             onAccepted: control.model.filter = text
             onCleared: control.model.filter = ""
@@ -487,7 +479,7 @@ StackView
 
                 MenuItem
                 {
-                    text: i18n("Preferences")
+                    text: i18n("Settings")
                     icon.name: "settings-configure"
                     onTriggered: windowRoot.openSettingsDialog()
                 }
@@ -711,7 +703,7 @@ StackView
 
             onClicked: (mouse) =>
                        {
-                           currentIndex = index
+                           cardsView.currentView.currentIndex = index
 
                            if(cardsView.selectionMode || (mouse.button == Qt.LeftButton && (mouse.modifiers & Qt.ControlModifier)))
                            {
@@ -725,7 +717,7 @@ StackView
 
             onDoubleClicked:
             {
-                control.currentIndex = index
+                cardsView.currentView.currentIndex = index
                 if(!Maui.Handy.singleClick && !cardsView.selectionMode)
                 {
                     currentNote = notesModel.get(index)
@@ -735,21 +727,21 @@ StackView
 
             onRightClicked:
             {
-                currentIndex = index
+                cardsView.currentView.currentIndex = index
                 currentNote = notesModel.get(index)
                 _notesMenu.show()
             }
 
             onPressAndHold:
             {
-                currentIndex = index
+                cardsView.currentView.currentIndex = index
                 currentNote = notesModel.get(index)
                 _notesMenu.show()
             }
 
             onToggled:
             {
-                currentIndex = index
+                cardsView.currentView.currentIndex = index
                 select(notesModel.get(index))
             }
 
@@ -800,7 +792,7 @@ StackView
 
                 onClicked: (mouse) =>
                            {
-                               currentIndex = index
+                               cardsView.currentView.currentIndex = index
                                console.log(index, notesModel.mappedToSource(index), notesList.indexOfNote(model.url))
 
                                if(cardsView.selectionMode || (mouse.button == Qt.LeftButton && (mouse.modifiers & Qt.ControlModifier)))
@@ -815,7 +807,7 @@ StackView
 
                 onDoubleClicked:
                 {
-                    control.currentIndex = index
+                    cardsView.currentView.currentIndex = index
                     if(!Maui.Handy.singleClick && !cardsView.selectionMode)
                     {
                         currentNote = notesModel.get(index)
@@ -825,21 +817,21 @@ StackView
 
                 onRightClicked:
                 {
-                    currentIndex = index
+                    cardsView.currentView.currentIndex = index
                     currentNote = notesModel.get(index)
                     _notesMenu.show()
                 }
 
                 onPressAndHold:
                 {
-                    currentIndex = index
+                    cardsView.currentView.currentIndex = index
                     currentNote = notesModel.get(index)
                     _notesMenu.show()
                 }
 
                 onToggled:
                 {
-                    currentIndex = index
+                    cardsView.currentView.currentIndex = index
                     select(notesModel.get(index))
                 }
             }

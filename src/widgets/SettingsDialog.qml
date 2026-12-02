@@ -4,6 +4,7 @@ import QtQuick.Controls
 import QtQuick.Layouts
 
 import org.mauikit.controls as Maui
+import org.mauikit.texteditor as TE
 
 Maui.SettingsDialog
 {
@@ -28,6 +29,23 @@ Maui.SettingsDialog
                 {
                     settings.font = font
                 }
+            }
+        }
+    }
+
+    Component
+    {
+        id: _colorSchemesPageComponent
+
+        TE.ColorSchemesPage
+        {
+            backgroundColor: settings.editorBackgroundColor || Maui.Theme.backgroundColor
+            currentTheme: settings.editorTheme
+            onCurrentThemeChanged: settings.editorTheme = currentTheme
+            onColorsPicked: (background, text) =>
+            {
+                settings.editorBackgroundColor = background
+                settings.editorTextColor = text
             }
         }
     }
@@ -57,6 +75,19 @@ Maui.SettingsDialog
                 checkable: true
                 checked: settings.autoReload
                 onToggled: settings.autoReload = !settings.autoReload
+            }
+        }
+
+        Maui.FlexSectionItem
+        {
+            label1.text: i18n("Color Scheme")
+            label2.text: i18n("Configure the color scheme of the editor.")
+
+            ToolButton
+            {
+                checkable: true
+                onToggled: control.addPage(_colorSchemesPageComponent)
+                icon.name: "go-next"
             }
         }
 
