@@ -4,6 +4,7 @@ import QtQuick.Controls
 import QtQuick.Layouts
 
 import org.mauikit.controls as Maui
+import org.mauikit.filebrowsing as FB
 
 Maui.ItemDelegate
 {
@@ -16,10 +17,13 @@ Maui.ItemDelegate
 
     property bool checkable: false
     property bool checked : false
+    readonly property string noteUrl: model.url || ""
 
     signal toggled(bool state)
+    signal tagsEdited()
 
     draggable: true
+    mouseArea.z: -1
 
     Drag.keys: ["text/uri-list"]
     Drag.mimeData: Drag.active ?
@@ -114,6 +118,7 @@ ColumnLayout
     anchors.fill: parent
     anchors.margins: Maui.Style.space.medium
     anchors.leftMargin: _tagColor.width + Maui.Style.space.medium
+    anchors.bottomMargin: tagsList.visible ? Maui.Style.space.medium + tagsList.implicitHeight + spacing : Maui.Style.space.medium
     spacing: Maui.Style.space.medium
     clip: true
 
@@ -172,6 +177,24 @@ ColumnLayout
         textFormat: TextEdit.MarkdownText
         font.pointSize: Maui.Style.fontSizes.medium
 
+    }
+}
+
+FB.TagList
+{
+    id: tagsList
+    anchors.left: _layout.left
+    anchors.right: _layout.right
+    anchors.bottom: parent.bottom
+    anchors.bottomMargin: Maui.Style.space.medium
+    visible: count > 0
+    showPlaceHolder: false
+    list.urls: control.noteUrl.length > 0 ? [control.noteUrl] : []
+    list.strict: false
+    onTagRemoved: (index) =>
+    {
+        list.removeFromUrls(index)
+        control.tagsEdited()
     }
 }
 

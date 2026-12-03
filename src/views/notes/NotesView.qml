@@ -37,6 +37,18 @@ StackView
         onTriggered: newNote(Maui.Handy.getClipboardText())
     }
 
+    Shortcut
+    {
+        sequence: "Escape"
+        context: Qt.WindowShortcut
+        enabled: control.depth <= 1 && (_selectionbar.count > 0 || cardsView.selectionMode)
+        onActivated:
+        {
+            _selectionbar.clear()
+            cardsView.selectionMode = false
+        }
+    }
+
     property alias cardsView : cardsView
 
     property alias list : notesList
@@ -166,7 +178,7 @@ StackView
                     iconSource: "dialog-warning"
                     label2.wrapMode: TextEdit.WordWrap
 
-                    iconSizeHint: Maui.Style.iconSizes.large
+                    iconSizeHint: 32
                     spacing: Maui.Style.space.big
 
                     // template.iconVisible: true
@@ -286,12 +298,23 @@ StackView
     Maui.InfoDialog
     {
         id: _removeNotesDialog
+        implicitWidth: Maui.Style.units.gridUnit * 22
+        template.iconSizeHint: 32
+        template.iconVisible: true
 
-        property var notes
+        Binding
+        {
+            target: _removeNotesDialog.footer.contentItem
+            property: "layoutDirection"
+            value: Qt.RightToLeft
+        }
+        property var notes: []
 
-        message: i18n("Are you sure you want to delete the selected notes?")
+        title: i18n("Delete")
+        message: i18np("Are you sure you want to delete this note? This action cannot be undone.",
+                       "Are you sure you want to delete these %1 notes? This action cannot be undone.", notes.length)
 
-        template.iconSource: "dialog-warning"
+        template.iconSource: "user-trash"
 
         standardButtons: Dialog.Discard | Dialog.Cancel
         Component.onCompleted: standardButton(Dialog.Discard).text = i18n("Delete")
@@ -307,10 +330,32 @@ StackView
             indices.sort(function(a, b) { return b - a })
             for (var i = 0; i < indices.length; i++)
                 notesList.remove(indices[i])
-            _selectionbar.clear()
+            for (var uri of notes)
+            {
+                if (_selectionbar.contains(uri))
+                    _selectionbar.removeAtUri(uri)
+            }
+            close()
         }
 
         onRejected: close()
+    }
+
+    FB.TagsDialog
+    {
+        id: _tagsDialog
+        property var notePaths: []
+        composerList.strict: false
+        onTagsReady:
+        {
+            for (const path of notePaths)
+            {
+                const index = notesList.indexOfNote(path)
+                if (index >= 0)
+                    notesList.refreshNote(index)
+            }
+            _selectionbar.clear()
+        }
     }
 
     FB.FileDialog
@@ -681,14 +726,14 @@ StackView
 
             Action
             {
-                text: i18n("Delete")
-                Maui.Controls.status: Maui.Controls.Negative
-                icon.name: "edit-delete"
+                text: i18n("Tags")
+                icon.name: "tag"
 
                 onTriggered:
                 {
-                    _removeNotesDialog.notes = _selectionbar.uris
-                    _removeNotesDialog.open()
+                    _tagsDialog.notePaths = Array.from(_selectionbar.uris)
+                    _tagsDialog.composerList.urls = Array.from(_selectionbar.items).map(item => item.url)
+                    _tagsDialog.open()
                 }
             }
         }
@@ -700,6 +745,8 @@ StackView
             checkable: cardsView.selectionMode
             checked: _selectionbar.contains(model.path)
             isCurrentItem: ListView.isCurrentItem
+
+            onTagsEdited: notesList.refreshNote(notesList.indexOfNote(model.path))
 
             onClicked: (mouse) =>
                        {
@@ -789,6 +836,8 @@ StackView
                 checkable: cardsView.selectionMode
                 checked: _selectionbar.contains(model.path)
                 isCurrentItem: parent.isCurrentItem
+
+                onTagsEdited: notesList.refreshNote(notesList.indexOfNote(model.path))
 
                 onClicked: (mouse) =>
                            {
@@ -882,12 +931,13 @@ StackView
             MenuItem
             {
                 icon.name: "edit-delete"
-                text: i18n("Remove")
+                text: i18n("Delete")
                 Maui.Controls.status: Maui.Controls.Negative
                 onTriggered:
                 {
-                    notesList.remove(notesModel.mappedToSource(cardsView.currentIndex))
+                    _removeNotesDialog.notes = [currentNote.path]
                     _notesMenu.close()
+                    _removeNotesDialog.open()
                 }
             }
 
