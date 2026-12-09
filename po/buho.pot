@@ -1,0 +1,277 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the maui-buho package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: maui-buho\n"
+"Report-Msgid-Bugs-To: https://github.com/Nitrux/maui-buho/issues\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: src/views/notes/NotesView.qml:469 src/views/notes/NotesView.qml:541
+msgid "About"
+msgstr ""
+
+#: src/views/notes/NotesView.qml:314
+msgid ""
+"Are you sure you want to delete this note? This action cannot be undone."
+msgid_plural ""
+"Are you sure you want to delete these %1 notes? This action cannot be "
+"undone."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/widgets/SettingsDialog.qml:71
+msgid "Auto Reload"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:59
+msgid "Auto Save"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:72
+msgid "Auto reload the text on external changes."
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:60
+msgid "Auto saves your file every few seconds"
+msgstr ""
+
+#: src/widgets/NewNoteDialog.qml:152 src/widgets/NewNoteDialog.qml:264
+msgid "Body"
+msgstr ""
+
+#: src/widgets/ShortcutsDialog.qml:48
+msgid "Bold"
+msgstr ""
+
+#: src/main.cpp:50 src/main.qml:16
+msgid "Buho"
+msgstr ""
+
+#: src/widgets/ShortcutsDialog.qml:142
+msgid "Clear Formatting"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:83
+msgid "Color Scheme"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:84
+msgid "Configure the color scheme of the editor."
+msgstr ""
+
+#: src/widgets/NewNoteDialog.qml:410
+msgid "Copy"
+msgstr ""
+
+#: src/main.cpp:52
+msgid "Create and organize your notes."
+msgstr ""
+
+#: src/views/notes/NotesView.qml:493
+msgid "Created (newest)"
+msgstr ""
+
+#: src/views/notes/NotesView.qml:494
+msgid "Created (oldest)"
+msgstr ""
+
+#: src/widgets/NewNoteDialog.qml:418
+msgid "Cut"
+msgstr ""
+
+#: src/views/notes/NotesView.qml:313 src/views/notes/NotesView.qml:320
+#: src/views/notes/NotesView.qml:934
+msgid "Delete"
+msgstr ""
+
+#: src/views/notes/NotesView.qml:923
+msgid "Deselect"
+msgstr ""
+
+#: src/main.cpp:57 src/main.cpp:58
+msgid "Developer"
+msgstr ""
+
+#: src/views/notes/NotesView.qml:204
+msgid "Discard"
+msgstr ""
+
+#: src/widgets/CardDelegate.qml:81
+msgid "Edit this note"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:55 src/widgets/ShortcutsDialog.qml:44
+msgid "Editor"
+msgstr ""
+
+#: src/widgets/CardDelegate.qml:80
+msgid "Empty"
+msgstr ""
+
+#: src/views/notes/NotesView.qml:718
+msgid "Export"
+msgstr ""
+
+#: src/widgets/ShortcutsDialog.qml:168
+msgid "Find"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:19 src/widgets/SettingsDialog.qml:96
+msgid "Font"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:97
+msgid "Font family and size."
+msgstr ""
+
+#: src/widgets/NewNoteDialog.qml:152 src/widgets/NewNoteDialog.qml:264
+msgid "Heading 1"
+msgstr ""
+
+#: src/widgets/NewNoteDialog.qml:152 src/widgets/NewNoteDialog.qml:264
+msgid "Heading 2"
+msgstr ""
+
+#: src/widgets/NewNoteDialog.qml:152 src/widgets/NewNoteDialog.qml:264
+msgid "Heading 3"
+msgstr ""
+
+#: src/widgets/NewNoteDialog.qml:152 src/widgets/NewNoteDialog.qml:264
+msgid "Heading 4"
+msgstr ""
+
+#: src/widgets/ShortcutsDialog.qml:100
+msgid "Insert Image"
+msgstr ""
+
+#: src/widgets/NewNoteDialog.qml:281 src/widgets/ShortcutsDialog.qml:87
+msgid "Insert Link"
+msgstr ""
+
+#: src/widgets/ShortcutsDialog.qml:61
+msgid "Italic"
+msgstr ""
+
+#: src/widgets/NewNoteDialog.qml:294
+msgid "Link text"
+msgstr ""
+
+#: src/views/notes/NotesView.qml:491
+msgid "Modified (newest)"
+msgstr ""
+
+#: src/views/notes/NotesView.qml:492
+msgid "Modified (oldest)"
+msgstr ""
+
+#: src/views/notes/NotesView.qml:23 src/widgets/ShortcutsDialog.qml:17
+msgid "New Note"
+msgstr ""
+
+#: src/views/notes/NotesView.qml:412
+msgid "No notes!"
+msgstr ""
+
+#: src/widgets/NewNoteDialog.qml:389
+msgid "Note saved"
+msgstr ""
+
+#: src/widgets/ShortcutsDialog.qml:13
+msgid "Notes"
+msgstr ""
+
+#: src/widgets/ShortcutsDialog.qml:114
+msgid "Ordered List"
+msgstr ""
+
+#: src/views/notes/NotesView.qml:33 src/widgets/NewNoteDialog.qml:426
+msgid "Paste"
+msgstr ""
+
+#: src/widgets/ShortcutsDialog.qml:30
+msgid "Paste from Clipboard"
+msgstr ""
+
+#: src/views/notes/NotesView.qml:154 src/views/notes/NotesView.qml:191
+msgid "Save"
+msgstr ""
+
+#: src/views/notes/NotesView.qml:434
+msgid "Search "
+msgstr ""
+
+#: src/views/notes/NotesView.qml:923
+msgid "Select"
+msgstr ""
+
+#: src/views/notes/NotesView.qml:455 src/views/notes/NotesView.qml:527
+msgid "Settings"
+msgstr ""
+
+#: src/views/notes/NotesView.qml:462 src/views/notes/NotesView.qml:534
+#: src/widgets/ShortcutsDialog.qml:9
+msgid "Shortcuts"
+msgstr ""
+
+#: src/views/notes/NotesView.qml:478 src/views/notes/NotesView.qml:570
+msgid "Sort"
+msgstr ""
+
+#: src/views/notes/NotesView.qml:729
+msgid "Tags"
+msgstr ""
+
+#: src/views/notes/NotesView.qml:177
+msgid ""
+"The note changes have not been saved. Are you sure you want to close the "
+"note?"
+msgstr ""
+
+#: src/widgets/NewNoteDialog.qml:365
+msgid ""
+"Title\n"
+"Body"
+msgstr ""
+
+#: src/views/notes/NotesView.qml:495
+msgid "Title (A-Z)"
+msgstr ""
+
+#: src/widgets/ShortcutsDialog.qml:156
+msgid "Toggle Preview"
+msgstr ""
+
+#: src/widgets/ShortcutsDialog.qml:74
+msgid "Underline"
+msgstr ""
+
+#: src/widgets/ShortcutsDialog.qml:128
+msgid "Unordered List"
+msgstr ""
+
+#: src/views/notes/NotesView.qml:413
+msgid "You can quickly create a new note"
+msgstr ""
+
+#: src/widgets/NewNoteDialog.qml:301
+msgid "https://..."
+msgstr ""
+
+#: src/views/notes/NotesView.qml:434
+msgid "notes"
+msgstr ""
+
+#: src/main.cpp:54
+msgid "© %1 Made by Nitrux | Built with MauiKit"
+msgstr ""

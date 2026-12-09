@@ -1,7 +1,8 @@
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
-"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"Report-Msgid-Bugs-To: https://github.com/Nitrux/maui-buho/issues\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
 "PO-Revision-Date: 2024-04-22 16:04\n"
 "Last-Translator: \n"
@@ -11,146 +12,354 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Crowdin-Project: kdeorg\n"
-"X-Crowdin-Project-ID: 269464\n"
-"X-Crowdin-Language: zh-CN\n"
 "X-Crowdin-File: /kf6-trunk/messages/buho/buho.pot\n"
 "X-Crowdin-File-ID: 56976\n"
+"X-Crowdin-Language: zh-CN\n"
+"X-Crowdin-Project: kdeorg\n"
+"X-Crowdin-Project-ID: 269464\n"
+"X-Generator: TolkTolk\n"
 
-#: src/main.cpp:54
-#, kde-format
-msgid "Create and organize your notes."
-msgstr "创建和整理您的笔记。"
+#: src/views/notes/NotesView.qml:469 src/views/notes/NotesView.qml:541
+msgid "About"
+msgstr "关于"
 
-#: src/main.cpp:59
-#, kde-format
-msgid "Developer"
-msgstr "开发人员"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d80fc019f68437bb8849d939dcf2066a773eb8fe534661cf205b0b55e2e61c76",
+# "contextual:8c614d7ca03d439ff99a58ea87c77b2b18e85fcf4896cec2bba35e2eb9d5cd76"]]
+#: src/views/notes/NotesView.qml:314
+msgid ""
+"Are you sure you want to delete this note? This action cannot be undone."
+msgid_plural ""
+"Are you sure you want to delete these %1 notes? This action cannot be "
+"undone."
+msgstr[0] "您确定要删除此笔记吗？此操作无法撤销。"
 
-#: src/main.qml:16
-#, kde-format
+#: src/widgets/SettingsDialog.qml:71
+msgid "Auto Reload"
+msgstr "自动重新加载"
+
+#: src/widgets/SettingsDialog.qml:59
+msgid "Auto Save"
+msgstr "自动保存"
+
+#: src/widgets/SettingsDialog.qml:72
+msgid "Auto reload the text on external changes."
+msgstr "检测到外部更改时自动重新加载文本。"
+
+#: src/widgets/SettingsDialog.qml:60
+msgid "Auto saves your file every few seconds"
+msgstr "每隔数秒自动保存文件"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d661c3d96d53ebc0ca8a55aae24b5df4a4d1bf28d37337b982fe8ebf54846eeb",
+# "contextual:e54b43ab2a3853fe94c069feb6c76232c6f74d68201f5e8ab3f4c251a0bc8484"]]
+#: src/widgets/NewNoteDialog.qml:152 src/widgets/NewNoteDialog.qml:264
+msgid "Body"
+msgstr "正文"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["5ceac65ed8ee2ca66e5c5383573e4057d803ca6aadd214e37beb30b46fe194fa",
+# "contextual:4d8f21ce029b884d47fce00e70b9003f880df9eb06d915052fdd2546ce82ed3d"]]
+#: src/widgets/ShortcutsDialog.qml:48
+msgid "Bold"
+msgstr "加粗"
+
+#: src/main.cpp:50 src/main.qml:16
 msgid "Buho"
 msgstr "Buho"
 
-#: src/views/notes/NotesView.qml:72
-#, kde-format
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["0e40ec4be29c2c81a9dc44b67ed079ba5f4a6bb76bd53c8a420d0159d7b3521f",
+# "contextual:e2507255d6578a6faa88ccd8f2637fae50555471fd3540ec1b945662968163b0"]]
+#: src/widgets/ShortcutsDialog.qml:142
+msgid "Clear Formatting"
+msgstr "清除格式"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["4449d5f9b0ba4b8f085e1c0894c790e4f99430585d68583309a9e392c41718a3",
+# "contextual:43e676c8edb5c334493c62f877222b4483cc46cb12041e30d98ea4f68176f2d3"]]
+#: src/widgets/SettingsDialog.qml:83
+msgid "Color Scheme"
+msgstr "颜色方案"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["244a9a0a965d171dd4b2f62cc08215d760fcc78a2e000a12811fa6db3a7d2a37",
+# "contextual:209e6c19870d34ba70b88cc253e7aa25d1883e2b5717c8b89f9d32bbe0558665"]]
+#: src/widgets/SettingsDialog.qml:84
+msgid "Configure the color scheme of the editor."
+msgstr "配置编辑器的颜色方案"
+
+#: src/widgets/NewNoteDialog.qml:410
+msgid "Copy"
+msgstr "复制"
+
+#: src/main.cpp:52
+msgid "Create and organize your notes."
+msgstr "创建和整理您的笔记。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7e941c1f6fc1489d80f3e15ac39c577d17c7f08b7a4a2826b8e24966292f934c",
+# "contextual:1f352267ef91d93ca7792d6b5152f0e33974d8b7eeb0268d03c5c9f329408ebe"]]
+#: src/views/notes/NotesView.qml:493
+msgid "Created (newest)"
+msgstr "最新创建"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["4e1a5de8d9ad19a1885ff7af37c0fb3e10d56c15bcc39178f8f95bb37318f017",
+# "contextual:db2100013741fca5deac2910877c81cf574061f16d070fc57c66e30647ebf750"]]
+#: src/views/notes/NotesView.qml:494
+msgid "Created (oldest)"
+msgstr "最早创建"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["410a8e8a6bf253aca72cdf65b08e0fac3de9bae9cd5a6d01ec76854742e5afce",
+# "contextual:34f3be9b80a02d3c1f6d059a6012275ac8de228b0a345cb1608507cf1ddacc7a"]]
+#: src/widgets/NewNoteDialog.qml:418
+msgid "Cut"
+msgstr "剪切"
+
+#: src/views/notes/NotesView.qml:313 src/views/notes/NotesView.qml:320
+#: src/views/notes/NotesView.qml:934
+msgid "Delete"
+msgstr "删除"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["02d1152b3568b75ac84be77a75eb65feb558941cb8d1399823d3f0e727fbd293",
+# "contextual:df630265285de0bb9b0a1e3f61abf31ec0af616797a7040ca02dfc2e4b1b4217"]]
+#: src/views/notes/NotesView.qml:923
+msgid "Deselect"
+msgstr "取消选中"
+
+#: src/main.cpp:57 src/main.cpp:58
+msgid "Developer"
+msgstr "开发人员"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["b16f71b55691cdc3055ae0a3fb270f0222252c3c032223ae78ccc562be4f212b",
+# "contextual:f1beec86593f18bcc7a1c6de1ab62fc6bd9e55fe244e5322125dfcdd3445aa55"]]
+#: src/views/notes/NotesView.qml:204
+msgid "Discard"
+msgstr "丢弃"
+
+#: src/widgets/CardDelegate.qml:81
+msgid "Edit this note"
+msgstr "编辑此笔记"
+
+#: src/widgets/SettingsDialog.qml:55 src/widgets/ShortcutsDialog.qml:44
+msgid "Editor"
+msgstr "编辑器"
+
+#: src/widgets/CardDelegate.qml:80
+msgid "Empty"
+msgstr "空白"
+
+#: src/views/notes/NotesView.qml:718
+msgid "Export"
+msgstr "导出"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["3003318e729a860b606ed5cfb6498af51c048b943c922f488c1ecd81fd0aa982",
+# "contextual:f2ee85e0ec3b460354bf35190d92742eb7b55d74079f45c4c500048fe11a43eb"]]
+#: src/widgets/ShortcutsDialog.qml:168
+msgid "Find"
+msgstr "查找"
+
+#: src/widgets/SettingsDialog.qml:19 src/widgets/SettingsDialog.qml:96
+msgid "Font"
+msgstr "字体"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["0e2852697d3ff7da276082ef8f2be7d38425f0f603cd2b554ce52fb1a832b3c9",
+# "contextual:d46e0827fa251b2398bfe467291ce6eaeb18f41f48c97b5eed1dac5905a00891"]]
+#: src/widgets/SettingsDialog.qml:97
+msgid "Font family and size."
+msgstr "字体系列和大小"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d1b7fbdb281b4f24366dd27f6f2ff5925dbf1d8cdb803b5f352545e43ae3814d",
+# "contextual:e54b43ab2a3853fe94c069feb6c76232c6f74d68201f5e8ab3f4c251a0bc8484"]]
+#: src/widgets/NewNoteDialog.qml:152 src/widgets/NewNoteDialog.qml:264
+msgid "Heading 1"
+msgstr "标题1"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["c73f3b675c97ac194759bedd3a97f28fc03aa6a3fad44db6dd3b5cced92bb2f9",
+# "contextual:e54b43ab2a3853fe94c069feb6c76232c6f74d68201f5e8ab3f4c251a0bc8484"]]
+#: src/widgets/NewNoteDialog.qml:152 src/widgets/NewNoteDialog.qml:264
+msgid "Heading 2"
+msgstr "标题2"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["5ab3908a3c11cd49f03aa8842b5747f587a1bd859242688c9df8814f59a1394c",
+# "contextual:e54b43ab2a3853fe94c069feb6c76232c6f74d68201f5e8ab3f4c251a0bc8484"]]
+#: src/widgets/NewNoteDialog.qml:152 src/widgets/NewNoteDialog.qml:264
+msgid "Heading 3"
+msgstr "标题3"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["c12d273a97ed9751a59e9985b943d5c0a4060f41e22b7fa1782906e755f2c306",
+# "contextual:e54b43ab2a3853fe94c069feb6c76232c6f74d68201f5e8ab3f4c251a0bc8484"]]
+#: src/widgets/NewNoteDialog.qml:152 src/widgets/NewNoteDialog.qml:264
+msgid "Heading 4"
+msgstr "标题4"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["8cc9b8b06e344601340f6c8fc523e0dc980776d05dd2d5d0333293d69e851c15",
+# "contextual:82e741763789e6f0ded454e77de838efefb986edbd98108f8cc81e1fd995e592"]]
+#: src/widgets/ShortcutsDialog.qml:100
+msgid "Insert Image"
+msgstr "插入图片"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["1ad3caebdf47735b09ddde6a2f609b9c21b17d34844278bc244dc1b4dcbccc26",
+# "contextual:89a766e5cbeb9d99b3534b63ad59912787c77101249f867491b0728cebdb3996"]]
+#: src/widgets/NewNoteDialog.qml:281 src/widgets/ShortcutsDialog.qml:87
+msgid "Insert Link"
+msgstr "插入链接"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["217901c51a44d8b16ca8c7aa0cf469991f4fdfb3a021b7e03b7e790b2a1a762d",
+# "contextual:ffbd4a3952e981835f90726f66dfb011225780323623f0ef0ed1d6954d0e29f6"]]
+#: src/widgets/ShortcutsDialog.qml:61
+msgid "Italic"
+msgstr "斜体"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["f272197059a1116134697757656457e4402505f7f3591884d8ddc3b11e804d32",
+# "contextual:8c3171d7d309c9e17a112df546b156e4a9b8a5da6bb4ebc75e93a6911bd95808"]]
+#: src/widgets/NewNoteDialog.qml:294
+msgid "Link text"
+msgstr "链接文本"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["55233a1ff2d1a4ab1c1a379290065ca65f6936dbebb791c4b2e66778fa2b9de0",
+# "contextual:a62c66a59d6c57a6b23c2753ae90741b0ca07d25c8f6268310aa466837391578"]]
+#: src/views/notes/NotesView.qml:491
+msgid "Modified (newest)"
+msgstr "最新修改"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["51b22a029d94f957eefa395259f55c1c96277779a6224933876cc63570359d06",
+# "contextual:b3c3633161344c23a4dd3e12e02fbe24c8be7ab4fc447e184c8638a2e09d65cf"]]
+#: src/views/notes/NotesView.qml:492
+msgid "Modified (oldest)"
+msgstr "最早修改"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d3d2d99f600329e703803f4ea0e33fe65ddb41e7b03b0622cf425cd312dd2f1b",
+# "contextual:383859e145758b04a9aea341735f1d6089e0c46d9460cd7d5e562bf4fcce5621"]]
+#: src/views/notes/NotesView.qml:23 src/widgets/ShortcutsDialog.qml:17
+msgid "New Note"
+msgstr "新建笔记"
+
+#: src/views/notes/NotesView.qml:412
+msgid "No notes!"
+msgstr "没有笔记"
+
+#: src/widgets/NewNoteDialog.qml:389
+msgid "Note saved"
+msgstr "笔记已保存"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["b778e307964fb978f7deb01a76dcfb63f3c97b8ee695d9804e278dfc1dd4f016",
+# "contextual:38ee81a58365f3a67adb3f587a9224b2ee14c9ba61e4306dd1a997b6191ea5e0"]]
+#: src/widgets/ShortcutsDialog.qml:13
+msgid "Notes"
+msgstr "笔记"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["5d0bb2712dc8b22b6d3ffd077b611d83dbebcdf5b35244a40c726b1d83780a69",
+# "contextual:977a7cadbbcc779cc31a5c2ff4b544fc28251d716b9f22d820a12db90f256d64"]]
+#: src/widgets/ShortcutsDialog.qml:114
+msgid "Ordered List"
+msgstr "有序列表"
+
+#: src/views/notes/NotesView.qml:33 src/widgets/NewNoteDialog.qml:426
 msgid "Paste"
 msgstr "粘贴"
 
-#: src/views/notes/NotesView.qml:123 src/views/notes/NotesView.qml:160
-#, kde-format
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ff6abae1898a9af0e4cfaf586b9c1714d684829a0a1923f74bc7a43a519fb3c3",
+# "contextual:3a72ee6e393f9e73e5c3f86a0bd95e50212ad4c031ca0eaf6b9eeadffaef48a0"]]
+#: src/widgets/ShortcutsDialog.qml:30
+msgid "Paste from Clipboard"
+msgstr "从剪贴板粘贴"
+
+#: src/views/notes/NotesView.qml:154 src/views/notes/NotesView.qml:191
 msgid "Save"
 msgstr "保存"
 
-#: src/views/notes/NotesView.qml:146
-#, kde-format
+#: src/views/notes/NotesView.qml:434
+msgid "Search "
+msgstr "搜索 "
+
+#: src/views/notes/NotesView.qml:923
+msgid "Select"
+msgstr "选择"
+
+#: src/views/notes/NotesView.qml:455 src/views/notes/NotesView.qml:527
+msgid "Settings"
+msgstr "设置"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["6ab335864461b29576c0b4e9a9f82c34b309b020bdcc58d4e916150889d5d1ea",
+# "contextual:8ad5d7396898944ab447ee367eb36a0ec8b38a2ebb7be2142c3bba348dfbce35"]]
+#: src/views/notes/NotesView.qml:462 src/views/notes/NotesView.qml:534
+#: src/widgets/ShortcutsDialog.qml:9
+msgid "Shortcuts"
+msgstr "快捷方式"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a96c9a854190874dc5d97322bb9a1a2275997a594fca13b7f47ae6a90fdcfa7c",
+# "contextual:f9f27c4c7f7f5da5ec07819531ab2e3a822841d8c6c1be1755725623fab61f95"]]
+#: src/views/notes/NotesView.qml:478 src/views/notes/NotesView.qml:570
+msgid "Sort"
+msgstr "排序"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["1d0fd5f9336d9103b3ed62c663b44b847af5d14203b2259ddf35507659de5908",
+# "contextual:8e7cb795b15812e63e77a54be1cd578ea0a67ac4ed4d0d89d7d9ad65aefaf39a"]]
+#: src/views/notes/NotesView.qml:729
+msgid "Tags"
+msgstr "标签"
+
+#: src/views/notes/NotesView.qml:177
 msgid ""
 "The note changes have not been saved. Are you sure you want to close the "
 "note?"
 msgstr "笔记尚未保存。您确定要关闭笔记吗？"
 
-#: src/views/notes/NotesView.qml:271
-#, kde-format
-msgid "Are you sure you want to delete the selected notes?"
-msgstr "您确定要删除选定的笔记吗？"
-
-#: src/views/notes/NotesView.qml:303
-#, kde-format
-msgid "No notes!"
-msgstr "没有笔记"
-
-#: src/views/notes/NotesView.qml:304
-#, kde-format
-msgid "You can quickly create a new note"
-msgstr "您可以快速新建一个笔记"
-
-#: src/views/notes/NotesView.qml:308
-#, kde-format
-msgid "New note"
-msgstr "新建笔记"
-
-#: src/views/notes/NotesView.qml:331
-#, kde-format
-msgid "Search "
-msgstr "搜索 "
-
-#: src/views/notes/NotesView.qml:331
-#, kde-format
-msgid "notes"
-msgstr "笔记"
-
-#: src/views/notes/NotesView.qml:345
-#, kde-format
-msgid "Settings"
-msgstr "设置"
-
-#: src/views/notes/NotesView.qml:352
-#, kde-format
-msgid "About"
-msgstr "关于"
-
-#: src/views/notes/NotesView.qml:482
-#, kde-format
-msgid "Favorite"
-msgstr "收藏"
-
-#: src/views/notes/NotesView.qml:495 src/views/notes/NotesView.qml:715
-#, kde-format
-msgid "Export"
-msgstr "导出"
-
-#: src/views/notes/NotesView.qml:501 src/widgets/NewNoteDialog.qml:125
-#, kde-format
-msgid "Delete"
-msgstr "删除"
-
-#: src/views/notes/NotesView.qml:704
-#, kde-format
-msgid "UnFav"
-msgstr "取消收藏"
-
-#: src/views/notes/NotesView.qml:704 src/widgets/SettingsDialog.qml:154
-#, kde-format
-msgid "Fav"
-msgstr "收藏"
-
-#: src/views/notes/NotesView.qml:725
-#, kde-format
-msgid "Copy"
-msgstr "复制"
-
-#: src/views/notes/NotesView.qml:735
-#, kde-format
-msgid "Share"
-msgstr "分享"
-
-#: src/views/notes/NotesView.qml:746
-#, kde-format
-msgid "Select"
-msgstr "选择"
-
-#: src/views/notes/NotesView.qml:765
-#, kde-format
-msgid "Remove"
-msgstr "删除"
-
-#: src/widgets/CardDelegate.qml:79
-#, kde-format
-msgid "Empty"
-msgstr "空白"
-
-#: src/widgets/CardDelegate.qml:80
-#, kde-format
-msgid "Edit this note"
-msgstr "编辑此笔记"
-
-#: src/widgets/NewNoteDialog.qml:115
-#, kde-format
-msgid "Find and Replace"
-msgstr "查找与替换"
-
-#: src/widgets/NewNoteDialog.qml:165
-#, kde-format
+#: src/widgets/NewNoteDialog.qml:365
 msgid ""
 "Title\n"
 "Body"
@@ -158,122 +367,138 @@ msgstr ""
 "标题\n"
 "正文"
 
-#: src/widgets/NewNoteDialog.qml:189
-#, kde-format
-msgid "Note saved"
-msgstr "笔记已保存"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7ab9b3921501600c10b39b95a4ed5917a4594db799518e09a6ea9907204ca442",
+# "contextual:d2d2e9396dd025c8859cdbc3f834e3058ed67b5357838e6fb02e336b25d5f795"]]
+#: src/views/notes/NotesView.qml:495
+msgid "Title (A-Z)"
+msgstr "标题（A-Z）"
 
-#: src/widgets/SettingsDialog.qml:18 src/widgets/SettingsDialog.qml:91
-#, kde-format
-msgid "Font"
-msgstr "字体"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["cf2eb8e349fb552cca7f52bc72c2979b7402928329a81c4c630f98abd6923aff",
+# "contextual:cf924403be8ce23012e446f967fcc65b8f3ece57c24e73511a46a48087923d21"]]
+#: src/widgets/ShortcutsDialog.qml:156
+msgid "Toggle Preview"
+msgstr "切换预览"
 
-#: src/widgets/SettingsDialog.qml:36
-#, kde-format
-msgid "Editor"
-msgstr "编辑器"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d3b4a22b47250c5eafee06087f0eb2b60a7447472e95ef1fc44fa74b7275a421",
+# "contextual:f32a56b612ca19649b07c9c6fe2460d6ade3d8030cd7e94511d36ea9f6e16d68"]]
+#: src/widgets/ShortcutsDialog.qml:74
+msgid "Underline"
+msgstr "下划线"
 
-#: src/widgets/SettingsDialog.qml:41
-#, kde-format
-msgid "Spell Checker"
-msgstr "拼写检查"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["9ee5773e25a9d7394b639bcc9efbe2833d452c904395a5c2c650d94c1d086606",
+# "contextual:8877e576b9463d742918bd92b1a8471abcfd26718c8b7dfbc5577b3a067b4ea4"]]
+#: src/widgets/ShortcutsDialog.qml:128
+msgid "Unordered List"
+msgstr "无序列表"
 
-#: src/widgets/SettingsDialog.qml:42
-#, kde-format
-msgid "Check spelling and give suggestions."
-msgstr ""
+#: src/views/notes/NotesView.qml:413
+msgid "You can quickly create a new note"
+msgstr "您可以快速新建一个笔记"
 
-#: src/widgets/SettingsDialog.qml:53
-#, kde-format
-msgid "Auto Save"
-msgstr "自动保存"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e98a62ef23bb46bea5e086b0550bd084e6b7d4217855a1b596ebf80939adfd6a",
+# "contextual:e5fa97e6d5b1a8c6ac35665d9ace7661e9d6083d4d8e8f74e33b83f3a40f4fd5"]]
+#: src/widgets/NewNoteDialog.qml:301
+msgid "https://..."
+msgstr "https://..."
 
-#: src/widgets/SettingsDialog.qml:54
-#, kde-format
-msgid "Auto saves your file every few seconds"
-msgstr "每隔数秒自动保存文件"
+#: src/views/notes/NotesView.qml:434
+msgid "notes"
+msgstr "笔记"
 
-#: src/widgets/SettingsDialog.qml:65
-#, kde-format
-msgid "Auto Reload"
-msgstr "自动重新加载"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["9c9e257ab14b68edb43144a28270f56c8cded8aee2b4573554149e4a1e22e9b9",
+# "contextual:a476b5d50f49153e9c2f28cd3c73581da2e2c5b5760c5253b6681ad12322f680"]]
+#: src/main.cpp:54
+msgid "© %1 Made by Nitrux | Built with MauiKit"
+msgstr "© %1 由 Nitrux 开发 | 使用 MauiKit 构建"
 
-#: src/widgets/SettingsDialog.qml:66
 #, kde-format
-msgid "Auto reload the text on external changes."
-msgstr "检测到外部更改时自动重新加载文本。"
+#~ msgid "Are you sure you want to delete the selected notes?"
+#~ msgstr "您确定要删除选定的笔记吗？"
 
-#: src/widgets/SettingsDialog.qml:77
 #, kde-format
-msgid "Line Numbers"
-msgstr "显示行号"
+#~ msgid "New note"
+#~ msgstr "新建笔记"
 
-#: src/widgets/SettingsDialog.qml:78
 #, kde-format
-msgid "Display the line numbers on the left side."
-msgstr "显示行号到笔记左侧。"
+#~ msgid "Favorite"
+#~ msgstr "收藏"
 
-#: src/widgets/SettingsDialog.qml:92
 #, kde-format
-msgid "Font family and size."
-msgstr ""
+#~ msgid "UnFav"
+#~ msgstr "取消收藏"
 
-#: src/widgets/SettingsDialog.qml:105
 #, kde-format
-msgid "Syncing"
-msgstr "同步"
+#~ msgid "Fav"
+#~ msgstr "收藏"
 
-#: src/widgets/SettingsDialog.qml:110
 #, kde-format
-msgid "Auto sync"
-msgstr "自动同步"
+#~ msgid "Share"
+#~ msgstr "分享"
 
-#: src/widgets/SettingsDialog.qml:111
 #, kde-format
-msgid "Sync notes on start up."
-msgstr ""
+#~ msgid "Remove"
+#~ msgstr "删除"
 
-#: src/widgets/SettingsDialog.qml:124
 #, kde-format
-msgid "Sorting"
-msgstr "排序"
+#~ msgid "Find and Replace"
+#~ msgstr "查找与替换"
 
-#: src/widgets/SettingsDialog.qml:129
 #, kde-format
-msgid "Sort by"
-msgstr ""
+#~ msgid "Spell Checker"
+#~ msgstr "拼写检查"
 
-#: src/widgets/SettingsDialog.qml:130
 #, kde-format
-msgid "Change the sorting key."
-msgstr "选择排序依据的条件。"
+#~ msgid "Line Numbers"
+#~ msgstr "显示行号"
 
-#: src/widgets/SettingsDialog.qml:140
 #, kde-format
-msgid "Title"
-msgstr "标题"
+#~ msgid "Display the line numbers on the left side."
+#~ msgstr "显示行号到笔记左侧。"
 
-#: src/widgets/SettingsDialog.qml:147
 #, kde-format
-msgid "Date"
-msgstr "日期"
+#~ msgid "Syncing"
+#~ msgstr "同步"
 
-#: src/widgets/SettingsDialog.qml:163
 #, kde-format
-msgid "Sort Order"
-msgstr ""
+#~ msgid "Auto sync"
+#~ msgstr "自动同步"
 
-#: src/widgets/SettingsDialog.qml:164
 #, kde-format
-msgid "Change the sorting order."
-msgstr "选择排序顺序。"
+#~ msgid "Sorting"
+#~ msgstr "排序"
 
-#: src/widgets/SettingsDialog.qml:174
 #, kde-format
-msgid "Ascending"
-msgstr "升序"
+#~ msgid "Change the sorting key."
+#~ msgstr "选择排序依据的条件。"
 
-#: src/widgets/SettingsDialog.qml:182
 #, kde-format
-msgid "Descending"
-msgstr "降序"
+#~ msgid "Title"
+#~ msgstr "标题"
+
+#, kde-format
+#~ msgid "Date"
+#~ msgstr "日期"
+
+#, kde-format
+#~ msgid "Change the sorting order."
+#~ msgstr "选择排序顺序。"
+
+#, kde-format
+#~ msgid "Ascending"
+#~ msgstr "升序"
+
+#, kde-format
+#~ msgid "Descending"
+#~ msgstr "降序"

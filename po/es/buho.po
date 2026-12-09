@@ -8,7 +8,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: buho\n"
-"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"Report-Msgid-Bugs-To: https://github.com/Nitrux/maui-buho/issues\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
 "PO-Revision-Date: 2025-06-09 01:42+0100\n"
 "Last-Translator: Víctor Rodrigo Córdoba <vrcordoba@gmail.com>\n"
@@ -17,143 +17,365 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 25.04.0\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: TolkTolk\n"
 
-#: src/main.cpp:54
-#, kde-format
-msgid "Create and organize your notes."
-msgstr "Cree y organice sus notas."
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["df4924212c5e6e15f19e26e268f6575eccbdfd8d5fdd84e42d6b564928b578c5",
+# "contextual:06e7fb28f4d9660a3aaccaa0efe7b4ec65fae78e982add76e4b661405bdb3a15"]]
+#: src/views/notes/NotesView.qml:469 src/views/notes/NotesView.qml:541
+msgid "About"
+msgstr "Acerca"
 
-#: src/main.cpp:59
-#, kde-format
-msgid "Developer"
-msgstr "Desarrollador"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["3d8f2fb5223e8b0afd775a16d18369c1d932a4a4d71f70fc5aeb4ec27a1a4372",
+# "contextual:fa749deb02e40dff8cb948ca80016f84697c65ae380833ce4df4ac2406483f7e"],
+# ["ba652a35c17759767285792670b84b20f59ae519154be4025111634a1e83a79b",
+# "contextual:8a77078030aaf2ff5b9f6f515df6fab0ea3f7e2911134528d51c174274f75d91"]]
+#: src/views/notes/NotesView.qml:314
+msgid ""
+"Are you sure you want to delete this note? This action cannot be undone."
+msgid_plural ""
+"Are you sure you want to delete these %1 notes? This action cannot be "
+"undone."
+msgstr[0] ""
+"¿Estás seguro de que quieres eliminar esta nota? Esta acción no se puede "
+"deshacer."
+msgstr[1] ""
+"¿Estás seguro de que quieres eliminar estas %1 notas? Esta acción no se "
+"puede deshacer."
 
-#: src/main.qml:16
-#, kde-format
+#: src/widgets/SettingsDialog.qml:71
+msgid "Auto Reload"
+msgstr "Auto recargar"
+
+#: src/widgets/SettingsDialog.qml:59
+msgid "Auto Save"
+msgstr "Auto guardado"
+
+#: src/widgets/SettingsDialog.qml:72
+msgid "Auto reload the text on external changes."
+msgstr "Auto recargar el texto cuando hay cambios externos."
+
+#: src/widgets/SettingsDialog.qml:60
+msgid "Auto saves your file every few seconds"
+msgstr "Guarda automáticamente su archivo cada pocos segundos"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["397abbda03404b50f6721b5250499b12e5f787c60e0642357cf1c5b232074a90",
+# "contextual:719a685ff2f4dcd60b952a21cb190e8cb8f8e21ac7180ff06aabea4c7781fd4f"]]
+#: src/widgets/NewNoteDialog.qml:152 src/widgets/NewNoteDialog.qml:264
+msgid "Body"
+msgstr "Cuerpo"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["bd4d2fd19387053e7081843a60e1682907ef8119b53ddb3648ca6516d2acca24",
+# "contextual:e4b7e43b8cdc0555ddb471ffd6a92f4545ffbb5ec49e8a8089b315c028c89e56"]]
+#: src/widgets/ShortcutsDialog.qml:48
+msgid "Bold"
+msgstr "Negrita"
+
+#: src/main.cpp:50 src/main.qml:16
 msgid "Buho"
 msgstr "Buho"
 
-#: src/views/notes/NotesView.qml:72
-#, kde-format
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["8ce10bf5e410dbfb13623e937bba379b3851cb1b5bbe7dae0c7800097401a077",
+# "contextual:4fb4b790575c347dd1e18ffd6dc120d5cc2faaf49dad78322794f603ab836c5f"]]
+#: src/widgets/ShortcutsDialog.qml:142
+msgid "Clear Formatting"
+msgstr "Borrar formato"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["3874258fbb1c183d9fe336fced8a3d348d4c37e215e8fcbc96a975b1e36b234b",
+# "contextual:51ed8e2f1c3a3b5279097606308e8389d0a3819c2893d0907d04ca0e6e9f79cd"]]
+#: src/widgets/SettingsDialog.qml:83
+msgid "Color Scheme"
+msgstr "Esquema de colores"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7332f4b00a7568c8b969183b0ad17207fcea69a4596608a4a79e7e8464b546b8",
+# "contextual:21904ed1b9052d4c2897aa4865c99dc0e76e383c40587df8f5f381f8f824379b"]]
+#: src/widgets/SettingsDialog.qml:84
+msgid "Configure the color scheme of the editor."
+msgstr "Configurar el esquema de colores del editor"
+
+#: src/widgets/NewNoteDialog.qml:410
+msgid "Copy"
+msgstr "Copiar"
+
+#: src/main.cpp:52
+msgid "Create and organize your notes."
+msgstr "Cree y organice sus notas."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["075dc6f803c4dfbc8473493ebfca67fc206779022d654591a2326c02be5d01d7",
+# "contextual:e4f993f6144adc36ec83727834dbd1063432e4fed58e485d5be3d669c115b591"]]
+#: src/views/notes/NotesView.qml:493
+msgid "Created (newest)"
+msgstr "Creado (más reciente)"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["3b464050f461141a3195c85734ac53dd9186877a26630841cf5b3e7086f24c65",
+# "contextual:d861fe96c49440d318f78072bb678fadc15e73d9bba6c281b1e9f7e7bc2ed6ce"]]
+#: src/views/notes/NotesView.qml:494
+msgid "Created (oldest)"
+msgstr "Creado (más antiguo)"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2f04fbd94be9442bca795d413c28b09a00f5de7ef7e8c6f399186475d4f1d22b",
+# "contextual:0f26a87d6ca95152dfe98bd24833103e229630d04eefd76c952d425e37a80a74"]]
+#: src/widgets/NewNoteDialog.qml:418
+msgid "Cut"
+msgstr "Cortar"
+
+#: src/views/notes/NotesView.qml:313 src/views/notes/NotesView.qml:320
+#: src/views/notes/NotesView.qml:934
+msgid "Delete"
+msgstr "Borrar"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["85630e64570942dd314696fa1a976eccfb8ac0780eac95369a1d5a281693ce01",
+# "contextual:59d7a2447973c7faf533f635917821ae658302190a5a02bc7ce6ce4887119a3a"]]
+#: src/views/notes/NotesView.qml:923
+msgid "Deselect"
+msgstr "Deseleccionar"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["38ba62181ce544cd744c0dc11ac38140df75649f877cf1096fcc14991c7f9ed3",
+# "contextual:22712da10ea8b04e4ad53f5ce5aa6b4d63787d1ef4a534f299a96ed1fb098e42"]]
+#: src/main.cpp:57 src/main.cpp:58
+msgid "Developer"
+msgstr "Desarrollador"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["cfeaff8ba31daa5a3f20090a86ea15b91a559e1d540211c39ec24a74fa1a8cfe",
+# "contextual:575c4bc0dbc673d28782539b6eda7b7a23a1e10b73d72f98fd9ed7d1bd8dc95e"]]
+#: src/views/notes/NotesView.qml:204
+msgid "Discard"
+msgstr "Desechar"
+
+#: src/widgets/CardDelegate.qml:81
+msgid "Edit this note"
+msgstr "Editar esta nota"
+
+#: src/widgets/SettingsDialog.qml:55 src/widgets/ShortcutsDialog.qml:44
+msgid "Editor"
+msgstr "Editor"
+
+#: src/widgets/CardDelegate.qml:80
+msgid "Empty"
+msgstr "Vaciar"
+
+#: src/views/notes/NotesView.qml:718
+msgid "Export"
+msgstr "Exportar"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["5f55edf9008960128df99fce2812a6b1e54e099351ed83fa544b7fb7b4c1a1c5",
+# "contextual:e6674debc1adae1122ecae3ce287b13ffd2d8a70a803095afa9a9395a42d6192"]]
+#: src/widgets/ShortcutsDialog.qml:168
+msgid "Find"
+msgstr "Buscar"
+
+#: src/widgets/SettingsDialog.qml:19 src/widgets/SettingsDialog.qml:96
+msgid "Font"
+msgstr "Tipo de letra"
+
+#: src/widgets/SettingsDialog.qml:97
+msgid "Font family and size."
+msgstr "Tipo de letra y tamaño."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7450bec3bb39e886a53a726f04de67a453387d7f6767512358a0e996f79e13b4",
+# "contextual:719a685ff2f4dcd60b952a21cb190e8cb8f8e21ac7180ff06aabea4c7781fd4f"]]
+#: src/widgets/NewNoteDialog.qml:152 src/widgets/NewNoteDialog.qml:264
+msgid "Heading 1"
+msgstr "Título 1"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["8877b9e2999bc69e2620fb92e0f7bb6a421da9240902dfe6fb44d92ec944d89a",
+# "contextual:719a685ff2f4dcd60b952a21cb190e8cb8f8e21ac7180ff06aabea4c7781fd4f"]]
+#: src/widgets/NewNoteDialog.qml:152 src/widgets/NewNoteDialog.qml:264
+msgid "Heading 2"
+msgstr "Título 2"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["c4c32fab1de6b81ce58a71815a247c30e0a9f79a5cf5f44008f05d133f6ece8b",
+# "contextual:719a685ff2f4dcd60b952a21cb190e8cb8f8e21ac7180ff06aabea4c7781fd4f"]]
+#: src/widgets/NewNoteDialog.qml:152 src/widgets/NewNoteDialog.qml:264
+msgid "Heading 3"
+msgstr "Título 3"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["85281a63ea8041c5161147a5ec1588ae2197cfac375a1ca7fcd6ce6ac6456eb1",
+# "contextual:719a685ff2f4dcd60b952a21cb190e8cb8f8e21ac7180ff06aabea4c7781fd4f"]]
+#: src/widgets/NewNoteDialog.qml:152 src/widgets/NewNoteDialog.qml:264
+msgid "Heading 4"
+msgstr "Título 4"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["856693e4b1336bcfb4dcfb6cc98ebb16ed1c03cbb7a927943a4db3c44cc28f46",
+# "contextual:cc5e7a6f3080add1c19f6f51dbf1f0f1af79edc06d4671d85fc3c511941c900e"]]
+#: src/widgets/ShortcutsDialog.qml:100
+msgid "Insert Image"
+msgstr "Insertar imagen"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["247a20c6e0bfff169a09264f36c89699b5d5838aee9045b94e92de522c04dabd",
+# "contextual:60bc227fbe2f3a77dc9794878ae909a30bce5371e55a711dbfef4ffb6bbdd36f"]]
+#: src/widgets/NewNoteDialog.qml:281 src/widgets/ShortcutsDialog.qml:87
+msgid "Insert Link"
+msgstr "Insertar enlace"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e110e424e492a453d7593b7cb886c8869b792f698817a721c772a079ad0aa978",
+# "contextual:68f08e99529971026b60a575fd931c5bf6523c93cb2a0572ded11e781636166f"]]
+#: src/widgets/ShortcutsDialog.qml:61
+msgid "Italic"
+msgstr "Cursiva"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["25008f1a12514424872fcf28b8863e72a5f7c68cd6b3608bede899d17ebb1792",
+# "contextual:9ef3021729a3ccb39a871f134fedce69fab777ad6d04b87d805b2961ceb418ae"]]
+#: src/widgets/NewNoteDialog.qml:294
+msgid "Link text"
+msgstr "Texto del enlace"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["4f4bc3ed5275b75c9c7915095b3e15f90c375984d2f7a900fb113c8bfcc39672",
+# "contextual:5d6d994436b8181e2c71f8b1a07490aeaef877aecdbe2fcfe1a12b5b2072548c"]]
+#: src/views/notes/NotesView.qml:491
+msgid "Modified (newest)"
+msgstr "Modificado (más reciente)"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["3fcdd3b14b38f1ef71e539ba7679beb9b05e7a70b4b007ed54cb76bca9b7746d",
+# "contextual:6997eccb5132bd93b2c8e947d8eeed47ea8eb2e522e16bd17f09f9393be90738"]]
+#: src/views/notes/NotesView.qml:492
+msgid "Modified (oldest)"
+msgstr "Modificado (más antiguo)"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["dc6ac884f6f06306612f8d3716361b1bde991c90f5dc77057a1d34e9f9605c78",
+# "contextual:ebbefad29fc3807e0ccbd3a821a88c93b2a1876731950cc6113420d68ae49da6"]]
+#: src/views/notes/NotesView.qml:23 src/widgets/ShortcutsDialog.qml:17
+msgid "New Note"
+msgstr "Nueva nota"
+
+#: src/views/notes/NotesView.qml:412
+msgid "No notes!"
+msgstr "¡Sin notas!"
+
+#: src/widgets/NewNoteDialog.qml:389
+msgid "Note saved"
+msgstr "Nota guardada"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["8a6172e21a8758f7768bc353ffdbdb0b4daa4180ee5c82077de9ead26980ee61",
+# "contextual:182f5f9f73fed5c4268f5c77002d048b084860d8e735932eafd6edd37ec06042"]]
+#: src/widgets/ShortcutsDialog.qml:13
+msgid "Notes"
+msgstr "Notas"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["54e4885a01882cb6bd13ff515502fe1ace75fbdc859dcbf1848ff37ed9088ede",
+# "contextual:b2682942b0ccde79c4d22353ec2c68ea26a1723180441657b8ecf4e3e3abef62"]]
+#: src/widgets/ShortcutsDialog.qml:114
+msgid "Ordered List"
+msgstr "Lista ordenada"
+
+#: src/views/notes/NotesView.qml:33 src/widgets/NewNoteDialog.qml:426
 msgid "Paste"
 msgstr "Pegar"
 
-#: src/views/notes/NotesView.qml:123 src/views/notes/NotesView.qml:160
-#, kde-format
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a536c9fcae4e63dd0ea2ec24b8d1813b3d281c5a809817ee4d198e930bae3ec6",
+# "contextual:c2a5fbbb00c406fe7bfdb0af25fe57026098e3406973788394cc56aa63eb8977"]]
+#: src/widgets/ShortcutsDialog.qml:30
+msgid "Paste from Clipboard"
+msgstr "Copiar del portapapeles"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["13e51a210f45ed1b09bd6dfc2f64b834b06ed81424464750ca47a9eceb7da7ea",
+# "contextual:a5ce4c2a049043fb37120b1c6230e4621806a454d6d0fab2e986cce4f9f5ef16"]]
+#: src/views/notes/NotesView.qml:154 src/views/notes/NotesView.qml:191
 msgid "Save"
 msgstr "Guardar"
 
-#: src/views/notes/NotesView.qml:146
-#, kde-format
+#: src/views/notes/NotesView.qml:434
+msgid "Search "
+msgstr "Buscar "
+
+#: src/views/notes/NotesView.qml:923
+msgid "Select"
+msgstr "Seleccionar"
+
+#: src/views/notes/NotesView.qml:455 src/views/notes/NotesView.qml:527
+msgid "Settings"
+msgstr "Preferencias"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ca3cecf1334a1af8ba9771b344e633206961c0d8b83bc6c0cca837ee9483b84a",
+# "contextual:28358bbe22c0a015961ac8c88946f8e008eaece230d3b4e138d8624483305d33"]]
+#: src/views/notes/NotesView.qml:462 src/views/notes/NotesView.qml:534
+#: src/widgets/ShortcutsDialog.qml:9
+msgid "Shortcuts"
+msgstr "Atajos"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["39f93451ee48b979ba731947e75dc4dda58219a079ef3a244847acfbdf9b01ae",
+# "contextual:3a83a6f97d367da5b5e906a39bfd0529b8cfb61e80e8c922da325e319509e48e"]]
+#: src/views/notes/NotesView.qml:478 src/views/notes/NotesView.qml:570
+msgid "Sort"
+msgstr "Ordenar"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["137cb944c5267302b61ac3956a6d60f55b658cf9d3b6e81d49f093b6afadfa7f",
+# "contextual:e0012d86388f0c1c24ada099bd0d0748865ad07e8b9a4acb510602214937c196"]]
+#: src/views/notes/NotesView.qml:729
+msgid "Tags"
+msgstr "Etiquetas"
+
+#: src/views/notes/NotesView.qml:177
 msgid ""
 "The note changes have not been saved. Are you sure you want to close the "
 "note?"
 msgstr "Los cambios no han sido guardados. ¿Quiere cerrar la nota?"
 
-#: src/views/notes/NotesView.qml:271
-#, kde-format
-msgid "Are you sure you want to delete the selected notes?"
-msgstr "¿Está seguro de que quiere borrar las notas seleccionadas?"
-
-#: src/views/notes/NotesView.qml:303
-#, kde-format
-msgid "No notes!"
-msgstr "¡Sin notas!"
-
-#: src/views/notes/NotesView.qml:304
-#, kde-format
-msgid "You can quickly create a new note"
-msgstr "Puede crear rápidamente una nueva nota"
-
-#: src/views/notes/NotesView.qml:308
-#, kde-format
-msgid "New note"
-msgstr "Nueva nota"
-
-#: src/views/notes/NotesView.qml:331
-#, kde-format
-msgid "Search "
-msgstr "Buscar "
-
-#: src/views/notes/NotesView.qml:331
-#, kde-format
-msgid "notes"
-msgstr "notas"
-
-#: src/views/notes/NotesView.qml:345
-#, kde-format
-msgid "Settings"
-msgstr "Preferencias"
-
-#: src/views/notes/NotesView.qml:352
-#, kde-format
-msgid "About"
-msgstr "Acerca de"
-
-#: src/views/notes/NotesView.qml:482
-#, kde-format
-msgid "Favorite"
-msgstr "Favorita"
-
-#: src/views/notes/NotesView.qml:495 src/views/notes/NotesView.qml:715
-#, kde-format
-msgid "Export"
-msgstr "Exportar"
-
-#: src/views/notes/NotesView.qml:501 src/widgets/NewNoteDialog.qml:125
-#, kde-format
-msgid "Delete"
-msgstr "Borrar"
-
-#: src/views/notes/NotesView.qml:704
-#, kde-format
-msgid "UnFav"
-msgstr "Desmarcar como favorita"
-
-#: src/views/notes/NotesView.qml:704 src/widgets/SettingsDialog.qml:154
-#, kde-format
-msgid "Fav"
-msgstr "Marcar como favorita"
-
-#: src/views/notes/NotesView.qml:725
-#, kde-format
-msgid "Copy"
-msgstr "Copiar"
-
-#: src/views/notes/NotesView.qml:735
-#, kde-format
-msgid "Share"
-msgstr "Compartir"
-
-#: src/views/notes/NotesView.qml:746
-#, kde-format
-msgid "Select"
-msgstr "Seleccionar"
-
-#: src/views/notes/NotesView.qml:765
-#, kde-format
-msgid "Remove"
-msgstr "Eliminar"
-
-#: src/widgets/CardDelegate.qml:79
-#, kde-format
-msgid "Empty"
-msgstr "Vaciar"
-
-#: src/widgets/CardDelegate.qml:80
-#, kde-format
-msgid "Edit this note"
-msgstr "Editar esta nota"
-
-#: src/widgets/NewNoteDialog.qml:115
-#, kde-format
-msgid "Find and Replace"
-msgstr "Encontrar y remplazar"
-
-#: src/widgets/NewNoteDialog.qml:165
-#, kde-format
+#: src/widgets/NewNoteDialog.qml:365
 msgid ""
 "Title\n"
 "Body"
@@ -161,122 +383,151 @@ msgstr ""
 "Título\n"
 "Cuerpo"
 
-#: src/widgets/NewNoteDialog.qml:189
-#, kde-format
-msgid "Note saved"
-msgstr "Nota guardada"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["b4aa6cbb2538c0006b7071a435dd9d051faffbfb7796f0bc8ea5bedcbdf80ac7",
+# "contextual:7543a5831ec4fa0eb938b2625672be67d74fe20bee11de54413dd931c2d71934"]]
+#: src/views/notes/NotesView.qml:495
+msgid "Title (A-Z)"
+msgstr "Título (A-Z)"
 
-#: src/widgets/SettingsDialog.qml:18 src/widgets/SettingsDialog.qml:91
-#, kde-format
-msgid "Font"
-msgstr "Tipo de letra"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["afc7961518e3dc55f571be96c94cc5e6ff1b5373aa1b500573e41412d4a31fd5",
+# "contextual:1b3257bfa936706dff90998350a54adf3445887ab42c8469696a689100498c3e"]]
+#: src/widgets/ShortcutsDialog.qml:156
+msgid "Toggle Preview"
+msgstr "Alternar Vista de Previsualización"
 
-#: src/widgets/SettingsDialog.qml:36
-#, kde-format
-msgid "Editor"
-msgstr "Editor"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["63c928ead95dfce307d301ebf8552f9cefc2e88daf45836774f2a85cbe84958c",
+# "contextual:014da74132564c280cce5edc85f96f90e53b20e4e6762b7d38ab2915db2ca9d4"]]
+#: src/widgets/ShortcutsDialog.qml:74
+msgid "Underline"
+msgstr "Subrayar"
 
-#: src/widgets/SettingsDialog.qml:41
-#, kde-format
-msgid "Spell Checker"
-msgstr "Revisor ortográfico"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["6144a3877234fb59e26691f8e903b49e2e216de463ff1f3c27d6216c90e69d57",
+# "contextual:52f2109797d9823257d751565b0d62c0eace5ec8aad4e6fbe9fc828e1e4e0f93"]]
+#: src/widgets/ShortcutsDialog.qml:128
+msgid "Unordered List"
+msgstr "Lista Desordenada"
 
-#: src/widgets/SettingsDialog.qml:42
-#, kde-format
-msgid "Check spelling and give suggestions."
-msgstr "Comprueba ortografía y proporciona recomendaciones."
+#: src/views/notes/NotesView.qml:413
+msgid "You can quickly create a new note"
+msgstr "Puede crear rápidamente una nueva nota"
 
-#: src/widgets/SettingsDialog.qml:53
-#, kde-format
-msgid "Auto Save"
-msgstr "Auto guardado"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e98a62ef23bb46bea5e086b0550bd084e6b7d4217855a1b596ebf80939adfd6a",
+# "contextual:3cd7eb3a12d2212645d8b3030506a6f9ff592840dc62b05de145d989331a36f6"]]
+#: src/widgets/NewNoteDialog.qml:301
+msgid "https://..."
+msgstr "https://..."
 
-#: src/widgets/SettingsDialog.qml:54
-#, kde-format
-msgid "Auto saves your file every few seconds"
-msgstr "Guarda automáticamente su archivo cada pocos segundos"
+#: src/views/notes/NotesView.qml:434
+msgid "notes"
+msgstr "notas"
 
-#: src/widgets/SettingsDialog.qml:65
-#, kde-format
-msgid "Auto Reload"
-msgstr "Auto recargar"
+# Machine translated by TolkTolk.
+#: src/main.cpp:54
+msgid "© %1 Made by Nitrux | Built with MauiKit"
+msgstr "© %1 Hecho por Nitrux | Construido con MauiKit"
 
-#: src/widgets/SettingsDialog.qml:66
 #, kde-format
-msgid "Auto reload the text on external changes."
-msgstr "Auto recargar el texto cuando hay cambios externos."
+#~ msgid "Are you sure you want to delete the selected notes?"
+#~ msgstr "¿Está seguro de que quiere borrar las notas seleccionadas?"
 
-#: src/widgets/SettingsDialog.qml:77
 #, kde-format
-msgid "Line Numbers"
-msgstr "Números de línea"
+#~ msgid "New note"
+#~ msgstr "Nueva nota"
 
-#: src/widgets/SettingsDialog.qml:78
 #, kde-format
-msgid "Display the line numbers on the left side."
-msgstr "Mostrar los números de líneas en el lado izquierdo."
+#~ msgid "Favorite"
+#~ msgstr "Favorita"
 
-#: src/widgets/SettingsDialog.qml:92
 #, kde-format
-msgid "Font family and size."
-msgstr "Tipo de letra y tamaño."
+#~ msgid "UnFav"
+#~ msgstr "Desmarcar como favorita"
 
-#: src/widgets/SettingsDialog.qml:105
 #, kde-format
-msgid "Syncing"
-msgstr "Sincronizando"
+#~ msgid "Fav"
+#~ msgstr "Marcar como favorita"
 
-#: src/widgets/SettingsDialog.qml:110
 #, kde-format
-msgid "Auto sync"
-msgstr "Auto sincronizar"
+#~ msgid "Share"
+#~ msgstr "Compartir"
 
-#: src/widgets/SettingsDialog.qml:111
 #, kde-format
-msgid "Sync notes on start up."
-msgstr "Sincronizar notas en el inicio."
+#~ msgid "Remove"
+#~ msgstr "Eliminar"
 
-#: src/widgets/SettingsDialog.qml:124
 #, kde-format
-msgid "Sorting"
-msgstr "Ordenación"
+#~ msgid "Find and Replace"
+#~ msgstr "Encontrar y remplazar"
 
-#: src/widgets/SettingsDialog.qml:129
 #, kde-format
-msgid "Sort by"
-msgstr "Ordenar por"
+#~ msgid "Spell Checker"
+#~ msgstr "Revisor ortográfico"
 
-#: src/widgets/SettingsDialog.qml:130
 #, kde-format
-msgid "Change the sorting key."
-msgstr "Cambiar la clave de ordenación."
+#~ msgid "Check spelling and give suggestions."
+#~ msgstr "Comprueba ortografía y proporciona recomendaciones."
 
-#: src/widgets/SettingsDialog.qml:140
 #, kde-format
-msgid "Title"
-msgstr "Título"
+#~ msgid "Line Numbers"
+#~ msgstr "Números de línea"
 
-#: src/widgets/SettingsDialog.qml:147
 #, kde-format
-msgid "Date"
-msgstr "Fecha"
+#~ msgid "Display the line numbers on the left side."
+#~ msgstr "Mostrar los números de líneas en el lado izquierdo."
 
-#: src/widgets/SettingsDialog.qml:163
 #, kde-format
-msgid "Sort Order"
-msgstr "Tipo de orden"
+#~ msgid "Syncing"
+#~ msgstr "Sincronizando"
 
-#: src/widgets/SettingsDialog.qml:164
 #, kde-format
-msgid "Change the sorting order."
-msgstr "Cambiar el orden."
+#~ msgid "Auto sync"
+#~ msgstr "Auto sincronizar"
 
-#: src/widgets/SettingsDialog.qml:174
 #, kde-format
-msgid "Ascending"
-msgstr "Ascendente"
+#~ msgid "Sync notes on start up."
+#~ msgstr "Sincronizar notas en el inicio."
 
-#: src/widgets/SettingsDialog.qml:182
 #, kde-format
-msgid "Descending"
-msgstr "Descendente"
+#~ msgid "Sorting"
+#~ msgstr "Ordenación"
+
+#, kde-format
+#~ msgid "Sort by"
+#~ msgstr "Ordenar por"
+
+#, kde-format
+#~ msgid "Change the sorting key."
+#~ msgstr "Cambiar la clave de ordenación."
+
+#, kde-format
+#~ msgid "Title"
+#~ msgstr "Título"
+
+#, kde-format
+#~ msgid "Date"
+#~ msgstr "Fecha"
+
+#, kde-format
+#~ msgid "Sort Order"
+#~ msgstr "Tipo de orden"
+
+#, kde-format
+#~ msgid "Change the sorting order."
+#~ msgstr "Cambiar el orden."
+
+#, kde-format
+#~ msgid "Ascending"
+#~ msgstr "Ascendente"
+
+#, kde-format
+#~ msgid "Descending"
+#~ msgstr "Descendente"
