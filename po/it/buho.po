@@ -24,9 +24,9 @@ msgstr "Informazioni su"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["2985d502a46e53b5d67603af4c87ed06b59336cd0857afe4826c196a2b2ce450",
-# "contextual:76292bb9e341cb27fb76d45f5d111514c8f41c3eba78227a34330c7bbc645a35"],
+# "contextual:7d7727b1eb3c37f7986a50f3d20caababae87aebce9732cb3b641741882eaf17"],
 # ["c730b5e2eb8e728f91fae4447d29962d509ca0f2fd5839f175adfd09afcf1280",
-# "contextual:0cc5d0a9dab18c7845e04ac5c4935049450666935a45b4ec5d264b860d61245e"]]
+# "contextual:f27f6afe01b6f080700fee7d7776909eec7402b68368a390cc069c00e48f5490"]]
 #: src/views/notes/NotesView.qml:314
 msgid ""
 "Are you sure you want to delete this note? This action cannot be undone."
@@ -58,16 +58,16 @@ msgstr "Salva automaticamente i tuoi file ogni pochi secondi"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["d3aff719c77295ce78a40c6549cb88b3fc410eeb0ec1c046a3f28827b430142d",
-# "contextual:0900df61cab45a7ef20ea4a79f0b14ef39d6231dbb77253a04c10abd6d5901a0"]]
+# [["35d473e665c0096791a771679a6559b739f2aef60c8dbf263f5154293c660537",
+# "contextual:b5420aec0d5103fa0cb03835fdbaae64ce406f45037178807beec288d271dcad"]]
 #: src/widgets/NewNoteDialog.qml:152 src/widgets/NewNoteDialog.qml:264
 msgid "Body"
-msgstr "Corpo"
+msgstr "Testo principale"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["7b71a18814d806fdb2414456ead64c16a729e716bc4d93363d662c2f4a18fa17",
-# "contextual:674b01ea9aeea7331130cd3c1b86de3e186e261ee829ef01a1bba879dc494458"]]
+# "contextual:4ccfef490f5e198b47d0b081fca72f913836cb3857a82a802e4aa103903b5d2f"]]
 #: src/widgets/ShortcutsDialog.qml:48
 msgid "Bold"
 msgstr "Grassetto"
@@ -79,26 +79,26 @@ msgstr "Buho"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["12b7d0914ce59f1870412247924e0768b5fb8d247b8c3e85b84ad1badf4a0490",
-# "contextual:df82b90fb3538a2e32ac03778dc8a660e76e34fdbeca4d3881b49dc33cd01e09"]]
+# "contextual:e685c0fda27d8231ab3e06b83cae96b8f15fa20b0975436635e6e2738a9a3596"]]
 #: src/widgets/ShortcutsDialog.qml:142
 msgid "Clear Formatting"
 msgstr "Cancellare formattazione"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["a8257b3c9ea26dea278b5290ebdf77276357236c1a24f55e05332bb2fc51be31",
-# "contextual:e74450f7b0d2767352116d6183218f04a2e6fba0b7682ac52342228ee067a570"]]
+# [["c322104bb60065fb334d531ba7729a005afc49b28b0f9819cb86cb85ccedcb3c",
+# "contextual:5e7dfd568437ebdebead0ae9da9909678556efc956696436e3171323a3db44ad"]]
 #: src/widgets/SettingsDialog.qml:83
 msgid "Color Scheme"
-msgstr "Schema di colore"
+msgstr "Schema di colori"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["9df7b8adb11a4b15dbcbf4a351bf532ec04e46d5d8c172cb88a547b417993c15",
-# "contextual:00b239c0fa281bdf71ec53103ad7ddfb230885e9ead30458941a324be4f88226"]]
+# [["57716d9c9ca6ec53e59c9101824ae18024a44f8586c1de1f344a39b869c0ba41",
+# "contextual:e34bef839677de06f69175eedbfd16fb42a8dc9d3d4cbbf4a1281f03de88e584"]]
 #: src/widgets/SettingsDialog.qml:84
 msgid "Configure the color scheme of the editor."
-msgstr "Configura lo schema di colore dell’editor"
+msgstr "Configura lo schema di colori dell’editor."
 
 #: src/widgets/NewNoteDialog.qml:410
 msgid "Copy"
@@ -110,27 +110,27 @@ msgstr "Crea e organizza i tuoi appunti."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["4a01a5d508bc101dac87d116c62bf6d2a4da184353c88162cde371e57e16d573",
-# "contextual:0ed9d31fb01e285cac35a9317876154f134d48237d4a2a74a3d685972c4b3ed9"]]
+# [["aff0f045142e8bc7a6d55b4c210f4ae877e68a0663cc9c446373cf45485ce8e4",
+# "contextual:83093bf9f28f263c273410757e5e5842ef8fb2fac9e181a8ec9483d34d81b057"]]
 #: src/views/notes/NotesView.qml:493
 msgid "Created (newest)"
-msgstr "Creata (più recente)"
+msgstr "Creato (più recentemente)"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["52fa595963654a6b376440bbeac50398f667f39d6cbb246c36162b9884f38a8c",
-# "contextual:d10383cf0ba466ae7cc7e294fe881673b574bf2f2db6853897109d6bdb3a36dc"]]
+# [["a2bd315edbc454532950a7bb7ad049e53d4006903f1fe577f153c52fdc8ec6f2",
+# "contextual:8a979852ba30a8270f686cc21c7c2aa19db1124f5f64afc6886ed6c452f763c5"]]
 #: src/views/notes/NotesView.qml:494
 msgid "Created (oldest)"
-msgstr "Creata (più vecchia)"
+msgstr "Creato (più vecchio)"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["14d12a2070162ddb25e69f1a04600c237c65d35c811d9ed7ccd776bfb8777985",
-# "contextual:6ee6f0756645bc4200bc6c26b5d77839dfe44358a60be523467ae4ee7364e07c"]]
+# [["4bbd9643d9d26607c823b61e94f29d3e0d711fdd86c0ce1dd10a4dc248b8530c",
+# "contextual:74335ac22e4dda454ec1e03061396dd05f64eadbcd3e5191b294b3689f0a2035"]]
 #: src/widgets/NewNoteDialog.qml:418
 msgid "Cut"
-msgstr "Tagliare"
+msgstr "Taglia"
 
 #: src/views/notes/NotesView.qml:313 src/views/notes/NotesView.qml:320
 #: src/views/notes/NotesView.qml:934
@@ -139,11 +139,11 @@ msgstr "Elimina"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["d3f614c569d28643eac6d1667ffda9532205114e021e0f54a6c8684c38461e57",
-# "contextual:a09e37651f4eb9eaa0938df2521537aa0f93e06ee9cfb4f77cbae58baaf56f6a"]]
+# [["91e7cd2d791fb6ee991f6e822ec3451c992e007078be11b968d4bf9f10e78802",
+# "contextual:e15cb8a317007315cd786943e671362a620cd970a2dd5896ea2d1ac2c6b394be"]]
 #: src/views/notes/NotesView.qml:923
 msgid "Deselect"
-msgstr "Disselezionare"
+msgstr "Annulla selezione"
 
 #: src/main.cpp:57 src/main.cpp:58
 msgid "Developer"
@@ -151,11 +151,11 @@ msgstr "Sviluppatore"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["ee6bde2506c7c4bcadd4b1a72494a0ceb0ddfdab1dae855061648364e80bf2fa",
-# "contextual:ffe98b12369349b45dbc26da1d950dace1e822c521f45e00c746a8863bbcf029"]]
+# [["7efe336bd548c1eb2ddfa0bd4cb809ee7210f0896649795e33cfe51d34e0d8b5",
+# "contextual:f4e519dad85aedd32bf2dadf3a50b823aa095cf68ba2422f73a5ae441eae3c8d"]]
 #: src/views/notes/NotesView.qml:204
 msgid "Discard"
-msgstr "Eliminare"
+msgstr "Elimina"
 
 #: src/widgets/CardDelegate.qml:81
 msgid "Edit this note"
@@ -176,7 +176,7 @@ msgstr "Esporta"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["15910e265a5d3cfc959e66837e069697c502c14f3480e4eb9eb1984084f7b292",
-# "contextual:8184ea4e1d6a42b8d9c50a98e5231b0a4867a086db9339c43273cd32e320c1fc"]]
+# "contextual:e56a450e7c29c68d6454a0f2204372f343bbb19eb261aa3a41cc469f47313780"]]
 #: src/widgets/ShortcutsDialog.qml:168
 msgid "Find"
 msgstr "Cerca"
@@ -192,7 +192,7 @@ msgstr "Famiglia e dimensioni del carattere."
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["4f52f130d0b8d85591d2d941dc32431a7afe454ae5a588dc934eb41b3bcf9631",
-# "contextual:0900df61cab45a7ef20ea4a79f0b14ef39d6231dbb77253a04c10abd6d5901a0"]]
+# "contextual:b5420aec0d5103fa0cb03835fdbaae64ce406f45037178807beec288d271dcad"]]
 #: src/widgets/NewNoteDialog.qml:152 src/widgets/NewNoteDialog.qml:264
 msgid "Heading 1"
 msgstr "Titolo 1"
@@ -200,7 +200,7 @@ msgstr "Titolo 1"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["210acf9207d9357a2e492f6246309df66fc74e742a9eb0071b902e1140f8e5e5",
-# "contextual:0900df61cab45a7ef20ea4a79f0b14ef39d6231dbb77253a04c10abd6d5901a0"]]
+# "contextual:b5420aec0d5103fa0cb03835fdbaae64ce406f45037178807beec288d271dcad"]]
 #: src/widgets/NewNoteDialog.qml:152 src/widgets/NewNoteDialog.qml:264
 msgid "Heading 2"
 msgstr "Titolo 2"
@@ -208,7 +208,7 @@ msgstr "Titolo 2"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["9f4bf07083a2478b084191a794607aee7d3780826ed0c3ba91d0badf5de0310b",
-# "contextual:0900df61cab45a7ef20ea4a79f0b14ef39d6231dbb77253a04c10abd6d5901a0"]]
+# "contextual:b5420aec0d5103fa0cb03835fdbaae64ce406f45037178807beec288d271dcad"]]
 #: src/widgets/NewNoteDialog.qml:152 src/widgets/NewNoteDialog.qml:264
 msgid "Heading 3"
 msgstr "Titolo 3"
@@ -216,63 +216,63 @@ msgstr "Titolo 3"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["adc966df084977697970dfce6162fa6df1c39be4891865b7a22c8f9edf757bf9",
-# "contextual:0900df61cab45a7ef20ea4a79f0b14ef39d6231dbb77253a04c10abd6d5901a0"]]
+# "contextual:b5420aec0d5103fa0cb03835fdbaae64ce406f45037178807beec288d271dcad"]]
 #: src/widgets/NewNoteDialog.qml:152 src/widgets/NewNoteDialog.qml:264
 msgid "Heading 4"
 msgstr "Titolo 4"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["8e5751eb3c3484ac17e53002c42835dd58f9fb39956084ceb60be02f05ea1837",
-# "contextual:ecd6815d3ffc22d7faa2ecea6056eb4faa20d8493b79f56d72532b670195aca8"]]
+# [["8e24629733a346f5900598ab4a4adc797141e2591993222f68664af3f4e034e5",
+# "contextual:21a04470cd4ce7d9a47eadbaf9ad85cc7a1a624ff58b50011a8a6b748d69486d"]]
 #: src/widgets/ShortcutsDialog.qml:100
 msgid "Insert Image"
-msgstr "Inserire immagine"
+msgstr "Inserisci immagine"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["01a9c22b3d46756cad88ba764c4fe58bfaead3a6cac6f791b7eb01a8d208cbce",
-# "contextual:a14219464c450098c9560a798efde61e197839c2ac85f4cd5d81149a5d3048c4"]]
+# [["f776d4a862428aeb42f2cac1b33774c4e4be0760d8cd24386b1b34d8e14e8418",
+# "contextual:6e99b81417723e20efe350ae70268b95dba80d5869d830bc3078b7b311754bbb"]]
 #: src/widgets/NewNoteDialog.qml:281 src/widgets/ShortcutsDialog.qml:87
 msgid "Insert Link"
-msgstr "Inserisci link"
+msgstr "Inserisci un link"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["9ca55ce31f0a6916b4d954e6255d08236ef8554bf70e5cf28f4c408174d3d43d",
-# "contextual:cc898476acc22efcb4805c9c80262f340c68a750ced411f04ce075d71565c4cb"]]
+# [["f0c9caf649aba6294fe6deec2099335d03147c6f0e5d852aac14c939c35abd14",
+# "contextual:01d5ba08f61ee6e55c55c2f689ae59a9017813af3315acf04a53e5218b6a929b"]]
 #: src/widgets/ShortcutsDialog.qml:61
 msgid "Italic"
-msgstr "Corsivo"
+msgstr "In grassetto"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["33705c321b4ffdc6bcd207dbae55dd364949f2aeb723ac317966acafcf4c687e",
-# "contextual:c718a761032a7bd3b0ac243eba7c37143db4f56a9ba08e72a8842c67a39c6192"]]
+# "contextual:1eca7c4ace5b6dfcb88c68f9a773d7165e2cd6042c90cc914c1e2b2fffa9d3d9"]]
 #: src/widgets/NewNoteDialog.qml:294
 msgid "Link text"
 msgstr "Testo del link"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["0996f629e9adcaf500b49e42ba2b0b54fc47b4ccf945f38cf1302494643e0ae4",
-# "contextual:b7525fd84d62dd140b73e2a5a2076096d688fe0567e09257fbe188f3e7b688f1"]]
+# [["51a2bacec762432f64c940634c4b29785106bcc4c04a81ac0c5e36970caedadd",
+# "contextual:6646a856fa9e7c6577bd0448267166aae762b9d89d1aee9f814f47d915cd5d81"]]
 #: src/views/notes/NotesView.qml:491
 msgid "Modified (newest)"
-msgstr "Modificata (più recente)"
+msgstr "Modificato (più recente)"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["e95b3fc2eca3b22199baa378fe2cb4096caf1a62cb8152cfaecfd3f7fa6d52ab",
-# "contextual:72f126b84fda75833d761894e1507feaf5aef650963082a5c0a2ec45f060c003"]]
+# [["1555ddc9d08bf595dcaf1275ecea893d54dbd53779ec49ab838ad73d75c6accc",
+# "contextual:23d805cd6f0d8bd53a88b9dd98eea6a60117253fbceb119a65b376798ef95354"]]
 #: src/views/notes/NotesView.qml:492
 msgid "Modified (oldest)"
-msgstr "Modificata (più vecchia)"
+msgstr "Modificato (più vecchio)"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["75a0041fce2442afa8b09c2640c39c8f4edaad7e7187409f5806ab693229bca7",
-# "contextual:3d1b76a049d56054ba2792d05e26f55ac3ee004e310afce8e034a1bddbbc427f"]]
+# "contextual:68c83ad1fd36f63375b2a6dbfe65e418fb4b6a5c3dba1edac0129767b0d955a2"]]
 #: src/views/notes/NotesView.qml:23 src/widgets/ShortcutsDialog.qml:17
 msgid "New Note"
 msgstr "Nuova nota"
@@ -288,7 +288,7 @@ msgstr "Appunti salvati"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["d8da2c49df39d91df7ecd199b92da7bf264f026242ccc69b08daeadfe587c45b",
-# "contextual:1f173a780c1dc5c9ca764cf51edc5c574ce06dfb373516a9b66b122d4b253370"]]
+# "contextual:1fd655d6c861ab6696a1a940cc150b6de7e4774f2d6caa68981eeabf3e46758f"]]
 #: src/widgets/ShortcutsDialog.qml:13
 msgid "Notes"
 msgstr "Note"
@@ -296,7 +296,7 @@ msgstr "Note"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["756f323ca3d1593efc8764478796d84d8197f0c20fe08cd91e3c73e34d6db71e",
-# "contextual:f60b709f62355b844c717ac092a84036ec5690ba96116bfe3ec3f12d955f8b46"]]
+# "contextual:ef6c8a33342da6a87dbcaddc1780e823040ead6644ce5f2f662fba12b5a4f3f4"]]
 #: src/widgets/ShortcutsDialog.qml:114
 msgid "Ordered List"
 msgstr "Elenco ordinato"
@@ -307,11 +307,11 @@ msgstr "Incolla"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["d7c127f2dffa8ab9994fa2889ad200e60a6abb443dccbc960e2b7f2c7a186bf9",
-# "contextual:53979a490a9c4746755971b483967ffc4642aabc153a4f33b7d68fee2dd4ac80"]]
+# [["b263ede69a9fec3bd6bc57dcf588b00cce2fa0c079b7f4f89083eb71eed0ef36",
+# "contextual:182d59f901c237c1acb16b54677bdda9d5ba182888432f24adac044cadb466e6"]]
 #: src/widgets/ShortcutsDialog.qml:30
 msgid "Paste from Clipboard"
-msgstr "Incollare da clipboard"
+msgstr "Incolla dal menu di scelta rapida"
 
 #: src/views/notes/NotesView.qml:154 src/views/notes/NotesView.qml:191
 msgid "Save"
@@ -331,17 +331,17 @@ msgstr "Impostazioni"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["5753ea3780f34ad1295fb9957f1575e7e7578aa0e891d89524c26ad6f504cb1d",
-# "contextual:f799f824655b8830072caa4aac53a312d2d8952ad8e1c5b48a88e475ec4c0a7f"]]
+# [["ed54c2275815fa5a4226f339d72d758563da1dff3593e804f0ff38fc4149dc9d",
+# "contextual:d4bf7d5cd69ca198927c2055218e9c92f1ad2e1b3f117d14fe2ddfde6bde18fb"]]
 #: src/views/notes/NotesView.qml:462 src/views/notes/NotesView.qml:534
 #: src/widgets/ShortcutsDialog.qml:9
 msgid "Shortcuts"
-msgstr "Shortcut"
+msgstr "Funzioni rapide"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["e3eb32a752001be74df5dd5d08fe5e7627fe4ed7abf621850d3966cd11f4f8b9",
-# "contextual:f7741c32d0c6d61bd6374a593db4f7a972ceb3bfaa8b932771726d43913247bf"]]
+# "contextual:8bffa840fcb8a0337a8b5941dd99863a5b5e81a8691e96acba2c565c9e94a5b7"]]
 #: src/views/notes/NotesView.qml:478 src/views/notes/NotesView.qml:570
 msgid "Sort"
 msgstr "Ordina"
@@ -368,31 +368,31 @@ msgstr ""
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["8a3683b03a2fd4a10b38032ead33ad97d47444d2b34ac3e6018ede6a785e6b22",
-# "contextual:5e27a787d6ec06fdbdee7fc705962ab8c27ef16453a110726c4072aacf63ba93"]]
+# "contextual:421e4ccf7442fdef36d20d5a94a80623608be29419af1b54f04bedbd34e0d100"]]
 #: src/views/notes/NotesView.qml:495
 msgid "Title (A-Z)"
 msgstr "Titolo (A-Z)"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["04c5c34eb9535d74f7376cffdc6b2fc72e07b0690fb9800d3907f2b03f0f23a2",
-# "contextual:4cea198f1bf635d868b3da2d21eb76056cb6f198332ae0039026bc8f5196e68f"]]
+# [["41d9d37baf750018ee3990b9abb905af4cc583a330e6704f218caf47fd00529a",
+# "contextual:b396331962c429d6b7c62b852fb23cfe0fbf581d80197de4a423d1e9df905b86"]]
 #: src/widgets/ShortcutsDialog.qml:156
 msgid "Toggle Preview"
-msgstr "Attivare/Affermare"
+msgstr "Attivare/Azionare anteprima"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["2d503b89f18c13e42ba882477551df6dcb46f1e8edc7995b8ce9c1b0872a387c",
-# "contextual:39a41f357eb9debf33aafd1e86aba463a99241df2ca89fd25ad48de2c1740859"]]
+# [["596cffd5e0a9dc4b94b6e41c1ec2f50722d908e8235ff2c173d6115d8ca546a3",
+# "contextual:004de49c63d55e86d164ddadfc131a27d32efa3c9c8d2cd5e41767714e7b1ade"]]
 #: src/widgets/ShortcutsDialog.qml:74
 msgid "Underline"
-msgstr "Sottolineare"
+msgstr "Sottolinea"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["d5f69842358ded790f0a12e197ad2df9c273342d317a1659ba8cfd31451133e7",
-# "contextual:8c2060545f18f24d8b39dc8ea56ef95be6b4aa36a7031593bec5c0151956a993"]]
+# "contextual:27a2c0d80b92c3242193956689e1464db986256b507d3309fa5115c563b8d77d"]]
 #: src/widgets/ShortcutsDialog.qml:128
 msgid "Unordered List"
 msgstr "Elenco non ordinato"
@@ -404,7 +404,7 @@ msgstr "Puoi creare velocemente un nuovo appunto"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["e98a62ef23bb46bea5e086b0550bd084e6b7d4217855a1b596ebf80939adfd6a",
-# "contextual:635fcbd81f3486b7dda19dfddde75e7594fbf51605cb52b04268f56801d6c3a6"]]
+# "contextual:9c5204c054183bc37f94b1b48c24f92a4b4dab1b7a9ad73ca52f444000b67cfb"]]
 #: src/widgets/NewNoteDialog.qml:301
 msgid "https://..."
 msgstr "https://..."
@@ -416,7 +416,7 @@ msgstr "appunti"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["118e6e84321092061325b12402385d11f80f7e1bca1675723c1d2bcd97ace7c6",
-# "contextual:7a67005ce766828c91e7fb49e5c96a2e6b0d2cb8a584ee21be0faf445d41b6e4"]]
+# "contextual:3333416c4817c3d51d51008ed229f7ba0817a0606ffe27275c751779b7515e6e"]]
 #: src/main.cpp:54
 msgid "© %1 Made by Nitrux | Built with MauiKit"
 msgstr "© %1 Realizzato da Nitrux | Costruito con MauiKit"
