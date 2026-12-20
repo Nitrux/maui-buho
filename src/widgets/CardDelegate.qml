@@ -42,7 +42,7 @@ Rectangle
 
 background: Rectangle
 {
-    color: control.isCurrentItem || control.hovered || control.containsPress ? Qt.rgba(control.Maui.Theme.highlightColor.r, control.Maui.Theme.highlightColor.g, control.Maui.Theme.highlightColor.b, 0.2) : control.Maui.Theme.backgroundColor
+    color: control.isCurrentItem || control.hovered || control.containsPress ? Qt.tint(control.Maui.Theme.backgroundColor, Qt.rgba(control.Maui.Theme.highlightColor.r, control.Maui.Theme.highlightColor.g, control.Maui.Theme.highlightColor.b, 0.2)) : control.Maui.Theme.backgroundColor
     radius: control.cardRadius
 
     Item
