@@ -542,11 +542,13 @@ msgstr "© %1 entwickelt von Nitrux | Erstellt mit MauiKit"
 #~ msgid "Configure the global editor font family and size."
 #~ msgstr "Schriftfamilie und -größe des globalen Editors einrichten."
 
-#~ msgid "Family"
-#~ msgstr "Familie"
+#: ../mauikit-src/src/controls.6/FontPicker.qml:102
+msgid "Family"
+msgstr "Schriftfamilie"
 
-#~ msgid "Size"
-#~ msgstr "Größe"
+#: ../mauikit-src/src/controls.6/FontPicker.qml:146
+msgid "Size"
+msgstr "Größe"
 
 #~ msgid "Configure the syncing of notes and books."
 #~ msgstr "Abgleich von Notizen und Büchern einrichten."
@@ -615,3 +617,39 @@ msgstr "© %1 entwickelt von Nitrux | Erstellt mit MauiKit"
 
 #~ msgid "Cancel"
 #~ msgstr "Abbrechen"
+
+#: ../mauikit-src/src/controls.6/FontPicker.qml:103
+msgid "Pick the font family."
+msgstr "Wählen Sie die Schriftfamilie aus."
+
+#: ../mauikit-src/src/controls.6/FontPicker.qml:126
+msgid "Style"
+msgstr "Stil"
+
+#: ../mauikit-src/src/controls.6/FontPicker.qml:127
+msgid "Font style."
+msgstr "Schriftstil."
+
+#: ../mauikit-src/src/controls.6/FontPicker.qml:147
+msgid "Font size from recommended values."
+msgstr "Wählen Sie eine der empfohlenen Schriftgrößen aus."
+
+#: ../mauikit-src/src/controls.6/FontPicker.qml:166
+msgid "Monospaced Fonts"
+msgstr "Schriften mit fester Breite"
+
+#: ../mauikit-src/src/controls.6/FontPicker.qml:167
+msgid "Display only monospaced fonts."
+msgstr "Nur Schriften mit fester Breite anzeigen."
+
+#: ../mauikit-src/src/controls.6/FontPicker.qml:178
+msgid "Preview"
+msgstr "Vorschau"
+
+#: ../mauikit-src/src/controls.6/FontPicker.qml:179
+msgid "Test the font."
+msgstr "Probieren Sie die Schrift aus."
+
+#: ../mauikit-src/src/controls.6/FontPicker.qml:186
+msgid "The Quick Brown Fox Jumps Over The Lazy Dog"
+msgstr "Franz jagt im komplett verwahrlosten Taxi quer durch Bayern."

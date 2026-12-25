@@ -539,11 +539,13 @@ msgstr "© %1 Realizzato da Nitrux | Costruito con MauiKit"
 #~ msgstr ""
 #~ "Configura la famiglia e la dimensione di caratteri globali dell'editor."
 
-#~ msgid "Family"
-#~ msgstr "Famiglia"
+#: ../mauikit-src/src/controls.6/FontPicker.qml:102
+msgid "Family"
+msgstr "Famiglia"
 
-#~ msgid "Size"
-#~ msgstr "Dimensione"
+#: ../mauikit-src/src/controls.6/FontPicker.qml:146
+msgid "Size"
+msgstr "Dimensione"
 
 #~ msgid "Configure the syncing of notes and books."
 #~ msgstr "Configura la sincronizzazione degli appunti e dei libri."
@@ -732,3 +734,39 @@ msgstr "© %1 Realizzato da Nitrux | Costruito con MauiKit"
 #~ msgctxt "NewNoteDialog|"
 #~ msgid "Save"
 #~ msgstr "Salva"
+
+#: ../mauikit-src/src/controls.6/FontPicker.qml:103
+msgid "Pick the font family."
+msgstr "Scegli la famiglia di caratteri."
+
+#: ../mauikit-src/src/controls.6/FontPicker.qml:126
+msgid "Style"
+msgstr "Stile"
+
+#: ../mauikit-src/src/controls.6/FontPicker.qml:127
+msgid "Font style."
+msgstr "Stile del carattere."
+
+#: ../mauikit-src/src/controls.6/FontPicker.qml:147
+msgid "Font size from recommended values."
+msgstr "Scegli una delle dimensioni consigliate per il carattere."
+
+#: ../mauikit-src/src/controls.6/FontPicker.qml:166
+msgid "Monospaced Fonts"
+msgstr "Caratteri a spaziatura fissa"
+
+#: ../mauikit-src/src/controls.6/FontPicker.qml:167
+msgid "Display only monospaced fonts."
+msgstr "Mostra solo i caratteri a spaziatura fissa."
+
+#: ../mauikit-src/src/controls.6/FontPicker.qml:178
+msgid "Preview"
+msgstr "Anteprima"
+
+#: ../mauikit-src/src/controls.6/FontPicker.qml:179
+msgid "Test the font."
+msgstr "Prova il carattere."
+
+#: ../mauikit-src/src/controls.6/FontPicker.qml:186
+msgid "The Quick Brown Fox Jumps Over The Lazy Dog"
+msgstr "Quel fez sghembo copre davanti."
